@@ -4,6 +4,8 @@
 
 **像玩游戏一样，成为工程师。** 一间放在客厅里的空间机械实验室。站到机器狗面前，看它如何交替迈步。再把右手换成夹爪，试试让两根夹指平行合拢。
 
+![PlayCAD 在 PICO 模拟器中的完整视野，展示机器狗拆装、室内放置、V8 发动机和第一视角夹爪试戴](docs/showcase/playcad-pico.gif)
+
 [60 秒中文演示](docs/showcase/playcad.mp4) · [快速运行](#快速运行) · [技术架构](#技术架构) · [模型来源与授权](THIRD_PARTY_NOTICES.md)
 
 **跟着视频做三次小实验**　[下载中文字幕](docs/showcase/playcad.zh.srt)
