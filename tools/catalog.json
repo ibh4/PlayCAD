@@ -1,0 +1,3566 @@
+{
+  "generated_by": "tools/scan_assets.py",
+  "references_root": "references/",
+  "total_entries": 76,
+  "category_counts": {
+    "arm": 19,
+    "humanoid": 14,
+    "other_robot": 18,
+    "quadruped": 10,
+    "drone": 2,
+    "non_robot": 2,
+    "gripper": 6,
+    "sensor": 1,
+    "aerospace_exhibit": 3,
+    "quadruped_printed": 1
+  },
+  "entries": [
+    {
+      "id": "agilex_piper",
+      "name": "agilex_piper",
+      "category": "arm",
+      "source_type": "mujoco_menagerie",
+      "source_repo": "https://github.com/google-deepmind/mujoco_menagerie",
+      "source_ref": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+      "path": "references/menagerie/agilex_piper",
+      "primary_file": "references/menagerie/agilex_piper/piper.xml",
+      "xml_files": [
+        "piper.xml",
+        "scene.xml"
+      ],
+      "license": "MIT",
+      "license_file": "references/menagerie/agilex_piper/LICENSE",
+      "distribution_allowed": true,
+      "files_count": 90,
+      "total_bytes": 34562328,
+      "lfs_pointer_files": [],
+      "sha256_primary": "acda99733d0fc09ec8f750cf14dd8e1548414d4e51ec670c8ed88def3b410a97",
+      "status": "converted",
+      "converted_glb": "tools/cache/agilex_piper/agilex_piper.glb",
+      "glb_bytes": 7299380,
+      "part_count": 9,
+      "joint_count": 8,
+      "clip_count": 0,
+      "error": null,
+      "retry_command": "python3 tools/convert_mjcf.py '../references/menagerie/agilex_piper/piper.xml' 'tools/cache/agilex_piper' --name agilex_piper --timeout 120",
+      "validate": {
+        "nodes": 87,
+        "mesh_nodes": 77,
+        "meshes": 77,
+        "materials": 8,
+        "animations": 0,
+        "world_bbox_min": [
+          -0.3165,
+          -0.0,
+          -0.0739
+        ],
+        "world_bbox_max": [
+          0.1969,
+          0.2491,
+          0.0711
+        ]
+      }
+    },
+    {
+      "id": "agility_cassie",
+      "name": "agility_cassie",
+      "category": "humanoid",
+      "source_type": "mujoco_menagerie",
+      "source_repo": "https://github.com/google-deepmind/mujoco_menagerie",
+      "source_ref": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+      "path": "references/menagerie/agility_cassie",
+      "primary_file": "references/menagerie/agility_cassie/cassie.xml",
+      "xml_files": [
+        "cassie.xml",
+        "scene.xml"
+      ],
+      "license": "MIT",
+      "license_file": "references/menagerie/agility_cassie/LICENSE",
+      "distribution_allowed": true,
+      "files_count": 20,
+      "total_bytes": 7767176,
+      "lfs_pointer_files": [],
+      "sha256_primary": "ee650a1f643b3aaee11f8ee31e4abf4765d2488f9e5d7bf4dc2c59b5aab0ddcd",
+      "status": "converted",
+      "converted_glb": "tools/cache/agility_cassie/agility_cassie.glb",
+      "glb_bytes": 1763356,
+      "part_count": 25,
+      "joint_count": 23,
+      "clip_count": 0,
+      "error": null,
+      "retry_command": "python3 tools/convert_mjcf.py '../references/menagerie/agility_cassie/cassie.xml' 'tools/cache/agility_cassie' --name agility_cassie --timeout 120",
+      "validate": {
+        "nodes": 51,
+        "mesh_nodes": 25,
+        "meshes": 25,
+        "materials": 1,
+        "animations": 0,
+        "world_bbox_min": [
+          -0.4585,
+          -0.0043,
+          -0.265
+        ],
+        "world_bbox_max": [
+          0.1635,
+          1.2606,
+          0.265
+        ]
+      }
+    },
+    {
+      "id": "aloha",
+      "name": "aloha",
+      "category": "other_robot",
+      "source_type": "mujoco_menagerie",
+      "source_repo": "https://github.com/google-deepmind/mujoco_menagerie",
+      "source_ref": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+      "path": "references/menagerie/aloha",
+      "primary_file": "references/menagerie/aloha/aloha.xml",
+      "xml_files": [
+        "aloha.xml",
+        "filtered_cartesian_actuators.xml",
+        "joint_position_actuators.xml",
+        "keyframe_ctrl.xml",
+        "keyframe_no_act.xml",
+        "scene.xml"
+      ],
+      "license": "BSD-3-Clause",
+      "license_file": "references/menagerie/aloha/LICENSE",
+      "distribution_allowed": true,
+      "files_count": 43,
+      "total_bytes": 19884490,
+      "lfs_pointer_files": [],
+      "sha256_primary": "e4810a8ada3aeb7c245d524327e803657e9c8c980386041a6fef2c2ed99fe5bf",
+      "status": "converted",
+      "converted_glb": "tools/cache/aloha/aloha.glb",
+      "glb_bytes": 5033052,
+      "part_count": 18,
+      "joint_count": 16,
+      "clip_count": 0,
+      "error": null,
+      "retry_command": "python3 tools/convert_mjcf.py '../references/menagerie/aloha/aloha.xml' 'tools/cache/aloha' --name aloha --timeout 120",
+      "validate": {
+        "nodes": 45,
+        "mesh_nodes": 24,
+        "meshes": 24,
+        "materials": 1,
+        "animations": 0,
+        "world_bbox_min": [
+          -0.6665,
+          0.02,
+          -0.083
+        ],
+        "world_bbox_max": [
+          0.6665,
+          0.5611,
+          0.121
+        ]
+      }
+    },
+    {
+      "id": "anybotics_anymal_b",
+      "name": "anybotics_anymal_b",
+      "category": "quadruped",
+      "source_type": "mujoco_menagerie",
+      "source_repo": "https://github.com/google-deepmind/mujoco_menagerie",
+      "source_ref": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+      "path": "references/menagerie/anybotics_anymal_b",
+      "primary_file": "references/menagerie/anybotics_anymal_b/anymal_b.xml",
+      "xml_files": [
+        "anymal_b.xml",
+        "scene.xml"
+      ],
+      "license": "BSD-3-Clause",
+      "license_file": "references/menagerie/anybotics_anymal_b/LICENSE",
+      "distribution_allowed": true,
+      "files_count": 54,
+      "total_bytes": 59162755,
+      "lfs_pointer_files": [],
+      "sha256_primary": "72f568ba21d5c28a3a195758fb7087cb827bad4becc766b9e3780d4e80324c92",
+      "status": "converted",
+      "converted_glb": "tools/cache/anybotics_anymal_b/anybotics_anymal_b.glb",
+      "glb_bytes": 8937680,
+      "part_count": 13,
+      "joint_count": 13,
+      "clip_count": 0,
+      "error": null,
+      "retry_command": "python3 tools/convert_mjcf.py '../references/menagerie/anybotics_anymal_b/anymal_b.xml' 'tools/cache/anybotics_anymal_b' --name anybotics_anymal_b --timeout 120",
+      "validate": {
+        "nodes": 106,
+        "mesh_nodes": 92,
+        "meshes": 92,
+        "materials": 10,
+        "animations": 0,
+        "world_bbox_min": [
+          -0.4715,
+          0.0007,
+          -0.284
+        ],
+        "world_bbox_max": [
+          0.4715,
+          0.861,
+          0.284
+        ]
+      }
+    },
+    {
+      "id": "anybotics_anymal_c",
+      "name": "anybotics_anymal_c",
+      "category": "quadruped",
+      "source_type": "mujoco_menagerie",
+      "source_repo": "https://github.com/google-deepmind/mujoco_menagerie",
+      "source_ref": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+      "path": "references/menagerie/anybotics_anymal_c",
+      "primary_file": "references/menagerie/anybotics_anymal_c/anymal_c.xml",
+      "xml_files": [
+        "anymal_c.xml",
+        "anymal_c_mjx.xml",
+        "scene.xml",
+        "scene_mjx.xml"
+      ],
+      "license": "BSD-3-Clause",
+      "license_file": "references/menagerie/anybotics_anymal_c/LICENSE",
+      "distribution_allowed": true,
+      "files_count": 51,
+      "total_bytes": 18442786,
+      "lfs_pointer_files": [],
+      "sha256_primary": "ff3ac0a60c8d132e57fcb2afbb5b1210e36ab1341f28e3d86f891aefe0477a64",
+      "status": "converted",
+      "converted_glb": "tools/cache/anybotics_anymal_c/anybotics_anymal_c.glb",
+      "glb_bytes": 1928008,
+      "part_count": 13,
+      "joint_count": 13,
+      "clip_count": 0,
+      "error": null,
+      "retry_command": "python3 tools/convert_mjcf.py '../references/menagerie/anybotics_anymal_c/anymal_c.xml' 'tools/cache/anybotics_anymal_c' --name anybotics_anymal_c --timeout 120",
+      "validate": {
+        "nodes": 64,
+        "mesh_nodes": 50,
+        "meshes": 50,
+        "materials": 24,
+        "animations": 0,
+        "world_bbox_min": [
+          -0.5258,
+          -0.0119,
+          -0.3259
+        ],
+        "world_bbox_max": [
+          0.5258,
+          0.9045,
+          0.3259
+        ]
+      }
+    },
+    {
+      "id": "apptronik_apollo",
+      "name": "apptronik_apollo",
+      "category": "humanoid",
+      "source_type": "mujoco_menagerie",
+      "source_repo": "https://github.com/google-deepmind/mujoco_menagerie",
+      "source_ref": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+      "path": "references/menagerie/apptronik_apollo",
+      "primary_file": "references/menagerie/apptronik_apollo/apptronik_apollo.xml",
+      "xml_files": [
+        "apptronik_apollo.xml",
+        "scene.xml"
+      ],
+      "license": "Apache-2.0",
+      "license_file": "references/menagerie/apptronik_apollo/LICENSE",
+      "distribution_allowed": true,
+      "files_count": 51,
+      "total_bytes": 72084227,
+      "lfs_pointer_files": [],
+      "sha256_primary": "135c101cc64cdd03b9d6738def30250a06b615411b8f0cca7159a99375f4b952",
+      "status": "converted",
+      "converted_glb": "tools/cache/apptronik_apollo/apptronik_apollo.glb",
+      "glb_bytes": 29461568,
+      "part_count": 32,
+      "joint_count": 33,
+      "clip_count": 0,
+      "error": null,
+      "retry_command": "python3 tools/convert_mjcf.py '../references/menagerie/apptronik_apollo/apptronik_apollo.xml' 'tools/cache/apptronik_apollo' --name apptronik_apollo --timeout 120",
+      "validate": {
+        "nodes": 97,
+        "mesh_nodes": 60,
+        "meshes": 60,
+        "materials": 1,
+        "animations": 0,
+        "world_bbox_min": [
+          -0.2237,
+          -0.071,
+          -0.3263
+        ],
+        "world_bbox_max": [
+          0.2516,
+          1.8524,
+          0.3225
+        ]
+      }
+    },
+    {
+      "id": "arx_l5",
+      "name": "arx_l5",
+      "category": "other_robot",
+      "source_type": "mujoco_menagerie",
+      "source_repo": "https://github.com/google-deepmind/mujoco_menagerie",
+      "source_ref": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+      "path": "references/menagerie/arx_l5",
+      "primary_file": "references/menagerie/arx_l5/arx_l5.xml",
+      "xml_files": [
+        "arx_l5.xml",
+        "scene.xml"
+      ],
+      "license": "BSD-3-Clause",
+      "license_file": "references/menagerie/arx_l5/LICENSE",
+      "distribution_allowed": true,
+      "files_count": 16,
+      "total_bytes": 12676886,
+      "lfs_pointer_files": [],
+      "sha256_primary": "ca66d9d1f3b8730fde44e60d33cfe77c29f52aca505bd16b4bb6eb17e62148f9",
+      "status": "converted",
+      "converted_glb": "tools/cache/arx_l5/arx_l5.glb",
+      "glb_bytes": 3642828,
+      "part_count": 9,
+      "joint_count": 8,
+      "clip_count": 0,
+      "error": null,
+      "retry_command": "python3 tools/convert_mjcf.py '../references/menagerie/arx_l5/arx_l5.xml' 'tools/cache/arx_l5' --name arx_l5 --timeout 120",
+      "validate": {
+        "nodes": 20,
+        "mesh_nodes": 10,
+        "meshes": 10,
+        "materials": 1,
+        "animations": 0,
+        "world_bbox_min": [
+          -0.274,
+          -0.0,
+          -0.087
+        ],
+        "world_bbox_max": [
+          0.2578,
+          0.2675,
+          0.087
+        ]
+      }
+    },
+    {
+      "id": "berkeley_humanoid",
+      "name": "berkeley_humanoid",
+      "category": "humanoid",
+      "source_type": "mujoco_menagerie",
+      "source_repo": "https://github.com/google-deepmind/mujoco_menagerie",
+      "source_ref": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+      "path": "references/menagerie/berkeley_humanoid",
+      "primary_file": "references/menagerie/berkeley_humanoid/berkeley_humanoid.xml",
+      "xml_files": [
+        "berkeley_humanoid.xml",
+        "scene.xml"
+      ],
+      "license": "BSD-3-Clause",
+      "license_file": "references/menagerie/berkeley_humanoid/LICENSE",
+      "distribution_allowed": true,
+      "files_count": 19,
+      "total_bytes": 28865481,
+      "lfs_pointer_files": [],
+      "sha256_primary": "253d161d2928de8f69920b9d3c7467a6b28cf0c0257b233b8bfefc474ca17e71",
+      "status": "converted",
+      "converted_glb": "tools/cache/berkeley_humanoid/berkeley_humanoid.glb",
+      "glb_bytes": 9763400,
+      "part_count": 13,
+      "joint_count": 13,
+      "clip_count": 0,
+      "error": null,
+      "retry_command": "python3 tools/convert_mjcf.py '../references/menagerie/berkeley_humanoid/berkeley_humanoid.xml' 'tools/cache/berkeley_humanoid' --name berkeley_humanoid --timeout 120",
+      "validate": {
+        "nodes": 27,
+        "mesh_nodes": 13,
+        "meshes": 13,
+        "materials": 1,
+        "animations": 0,
+        "world_bbox_min": [
+          -0.1061,
+          0.0343,
+          -0.192
+        ],
+        "world_bbox_max": [
+          0.1264,
+          0.9079,
+          0.192
+        ]
+      }
+    },
+    {
+      "id": "bitcraze_crazyflie_2",
+      "name": "bitcraze_crazyflie_2",
+      "category": "drone",
+      "source_type": "mujoco_menagerie",
+      "source_repo": "https://github.com/google-deepmind/mujoco_menagerie",
+      "source_ref": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+      "path": "references/menagerie/bitcraze_crazyflie_2",
+      "primary_file": "references/menagerie/bitcraze_crazyflie_2/cf2.xml",
+      "xml_files": [
+        "cf2.xml",
+        "scene.xml"
+      ],
+      "license": "MIT",
+      "license_file": "references/menagerie/bitcraze_crazyflie_2/LICENSE",
+      "distribution_allowed": true,
+      "files_count": 45,
+      "total_bytes": 1879878,
+      "lfs_pointer_files": [],
+      "sha256_primary": "c1260dd47cded49edd5c1c02226529a5452a73f70000515f83bf223814037933",
+      "status": "converted",
+      "converted_glb": "tools/cache/bitcraze_crazyflie_2/bitcraze_crazyflie_2.glb",
+      "glb_bytes": 312092,
+      "part_count": 1,
+      "joint_count": 1,
+      "clip_count": 0,
+      "error": null,
+      "retry_command": "python3 tools/convert_mjcf.py '../references/menagerie/bitcraze_crazyflie_2/cf2.xml' 'tools/cache/bitcraze_crazyflie_2' --name bitcraze_crazyflie_2 --timeout 120",
+      "validate": {
+        "nodes": 9,
+        "mesh_nodes": 7,
+        "meshes": 7,
+        "materials": 7,
+        "animations": 0,
+        "world_bbox_min": [
+          -0.0547,
+          0.0875,
+          -0.0465
+        ],
+        "world_bbox_max": [
+          0.0508,
+          0.1185,
+          0.0515
+        ]
+      }
+    },
+    {
+      "id": "booster_t1",
+      "name": "booster_t1",
+      "category": "humanoid",
+      "source_type": "mujoco_menagerie",
+      "source_repo": "https://github.com/google-deepmind/mujoco_menagerie",
+      "source_ref": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+      "path": "references/menagerie/booster_t1",
+      "primary_file": "references/menagerie/booster_t1/t1.xml",
+      "xml_files": [
+        "scene.xml",
+        "t1.xml"
+      ],
+      "license": "Apache-2.0",
+      "license_file": "references/menagerie/booster_t1/LICENSE",
+      "distribution_allowed": true,
+      "files_count": 30,
+      "total_bytes": 10596095,
+      "lfs_pointer_files": [],
+      "sha256_primary": "10fb8b71033e485504c6a5006c3dbab4657a162554e4c0579b762037dd8f6c37",
+      "status": "converted",
+      "converted_glb": "tools/cache/booster_t1/booster_t1.glb",
+      "glb_bytes": 3012424,
+      "part_count": 24,
+      "joint_count": 24,
+      "clip_count": 0,
+      "error": null,
+      "retry_command": "python3 tools/convert_mjcf.py '../references/menagerie/booster_t1/t1.xml' 'tools/cache/booster_t1' --name booster_t1 --timeout 120",
+      "validate": {
+        "nodes": 49,
+        "mesh_nodes": 24,
+        "meshes": 24,
+        "materials": 2,
+        "animations": 0,
+        "world_bbox_min": [
+          -0.0536,
+          0.0256,
+          -0.6074
+        ],
+        "world_bbox_max": [
+          0.1713,
+          1.1931,
+          0.6074
+        ]
+      }
+    },
+    {
+      "id": "boston_dynamics_spot",
+      "name": "boston_dynamics_spot",
+      "category": "quadruped",
+      "source_type": "mujoco_menagerie",
+      "source_repo": "https://github.com/google-deepmind/mujoco_menagerie",
+      "source_ref": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+      "path": "references/menagerie/boston_dynamics_spot",
+      "primary_file": "references/menagerie/boston_dynamics_spot/spot.xml",
+      "xml_files": [
+        "scene.xml",
+        "scene_arm.xml",
+        "spot.xml",
+        "spot_arm.xml"
+      ],
+      "license": "BSD-3-Clause",
+      "license_file": "references/menagerie/boston_dynamics_spot/LICENSE",
+      "distribution_allowed": true,
+      "files_count": 62,
+      "total_bytes": 55169683,
+      "lfs_pointer_files": [],
+      "sha256_primary": "8bf1a321f1f88d5f3f8bfc3d30db75d198d6e0da8b101bdbce3eccb39240d495",
+      "status": "converted",
+      "converted_glb": "tools/cache/boston_dynamics_spot/boston_dynamics_spot.glb",
+      "glb_bytes": 10010664,
+      "part_count": 13,
+      "joint_count": 13,
+      "clip_count": 0,
+      "error": null,
+      "retry_command": "python3 tools/convert_mjcf.py '../references/menagerie/boston_dynamics_spot/spot.xml' 'tools/cache/boston_dynamics_spot' --name boston_dynamics_spot --timeout 120",
+      "validate": {
+        "nodes": 32,
+        "mesh_nodes": 18,
+        "meshes": 18,
+        "materials": 2,
+        "animations": 0,
+        "world_bbox_min": [
+          -0.4302,
+          0.0591,
+          -0.2242
+        ],
+        "world_bbox_max": [
+          0.4422,
+          0.8437,
+          0.2243
+        ]
+      }
+    },
+    {
+      "id": "dyna_taku",
+      "name": "dyna_taku",
+      "category": "arm",
+      "source_type": "mujoco_menagerie",
+      "source_repo": "https://github.com/google-deepmind/mujoco_menagerie",
+      "source_ref": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+      "path": "references/menagerie/dyna_taku",
+      "primary_file": "references/menagerie/dyna_taku/taku.xml",
+      "xml_files": [
+        "scene.xml",
+        "taku.xml"
+      ],
+      "license": "Apache-2.0",
+      "license_file": "references/menagerie/dyna_taku/LICENSE",
+      "distribution_allowed": true,
+      "files_count": 145,
+      "total_bytes": 69333199,
+      "lfs_pointer_files": [],
+      "sha256_primary": "10c30bb39f4d0eb559a58628b4f8183d3713de15818c4191e0d99926cae8d992",
+      "status": "converted",
+      "converted_glb": "tools/cache/dyna_taku/dyna_taku.glb",
+      "glb_bytes": 14680428,
+      "part_count": 32,
+      "joint_count": 34,
+      "clip_count": 0,
+      "error": null,
+      "retry_command": "python3 tools/convert_mjcf.py '../references/menagerie/dyna_taku/taku.xml' 'tools/cache/dyna_taku' --name dyna_taku --timeout 120",
+      "validate": {
+        "nodes": 149,
+        "mesh_nodes": 113,
+        "meshes": 113,
+        "materials": 11,
+        "animations": 0,
+        "world_bbox_min": [
+          -0.41,
+          0.0,
+          -0.3017
+        ],
+        "world_bbox_max": [
+          0.3675,
+          1.3647,
+          0.3017
+        ]
+      }
+    },
+    {
+      "id": "dynamixel_2r",
+      "name": "dynamixel_2r",
+      "category": "arm",
+      "source_type": "mujoco_menagerie",
+      "source_repo": "https://github.com/google-deepmind/mujoco_menagerie",
+      "source_ref": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+      "path": "references/menagerie/dynamixel_2r",
+      "primary_file": "references/menagerie/dynamixel_2r/dynamixel_2r.xml",
+      "xml_files": [
+        "dynamixel_2r.xml",
+        "scene.xml"
+      ],
+      "license": "MIT",
+      "license_file": "references/menagerie/dynamixel_2r/LICENSE",
+      "distribution_allowed": true,
+      "files_count": 22,
+      "total_bytes": 5699244,
+      "lfs_pointer_files": [],
+      "sha256_primary": "14c7abc024d5855b2c7f6f2d6b24d81e044a5e1f3f11633adeb97a8715037ec3",
+      "status": "converted",
+      "converted_glb": "tools/cache/dynamixel_2r/dynamixel_2r.glb",
+      "glb_bytes": 2812208,
+      "part_count": 3,
+      "joint_count": 2,
+      "clip_count": 0,
+      "error": null,
+      "retry_command": "python3 tools/convert_mjcf.py '../references/menagerie/dynamixel_2r/dynamixel_2r.xml' 'tools/cache/dynamixel_2r' --name dynamixel_2r --timeout 120",
+      "validate": {
+        "nodes": 84,
+        "mesh_nodes": 80,
+        "meshes": 80,
+        "materials": 15,
+        "animations": 0,
+        "world_bbox_min": [
+          -0.07,
+          0.1153,
+          -0.0335
+        ],
+        "world_bbox_max": [
+          0.07,
+          0.6,
+          0.0335
+        ]
+      }
+    },
+    {
+      "id": "fanuc_crx5ia",
+      "name": "fanuc_crx5ia",
+      "category": "arm",
+      "source_type": "mujoco_menagerie",
+      "source_repo": "https://github.com/google-deepmind/mujoco_menagerie",
+      "source_ref": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+      "path": "references/menagerie/fanuc_crx5ia",
+      "primary_file": "references/menagerie/fanuc_crx5ia/crx5ia.xml",
+      "xml_files": [
+        "crx5ia.xml",
+        "scene.xml"
+      ],
+      "license": "Apache-2.0",
+      "license_file": "references/menagerie/fanuc_crx5ia/LICENSE",
+      "distribution_allowed": true,
+      "files_count": 30,
+      "total_bytes": 7563683,
+      "lfs_pointer_files": [],
+      "sha256_primary": "5f5de365e521606e496f0edb27d73e6639a8c1192ad6448db025a61996d52f67",
+      "status": "converted",
+      "converted_glb": "tools/cache/fanuc_crx5ia/fanuc_crx5ia.glb",
+      "glb_bytes": 1727908,
+      "part_count": 7,
+      "joint_count": 6,
+      "clip_count": 0,
+      "error": null,
+      "retry_command": "python3 tools/convert_mjcf.py '../references/menagerie/fanuc_crx5ia/crx5ia.xml' 'tools/cache/fanuc_crx5ia' --name fanuc_crx5ia --timeout 120",
+      "validate": {
+        "nodes": 25,
+        "mesh_nodes": 17,
+        "meshes": 17,
+        "materials": 8,
+        "animations": 0,
+        "world_bbox_min": [
+          -0.1862,
+          -0.0,
+          -0.0744
+        ],
+        "world_bbox_max": [
+          0.575,
+          0.656,
+          0.2305
+        ]
+      }
+    },
+    {
+      "id": "flexiv_rizon4",
+      "name": "flexiv_rizon4",
+      "category": "arm",
+      "source_type": "mujoco_menagerie",
+      "source_repo": "https://github.com/google-deepmind/mujoco_menagerie",
+      "source_ref": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+      "path": "references/menagerie/flexiv_rizon4",
+      "primary_file": "references/menagerie/flexiv_rizon4/flexiv_rizon4.xml",
+      "xml_files": [
+        "flexiv_rizon4.xml",
+        "scene.xml"
+      ],
+      "license": "Apache-2.0",
+      "license_file": "references/menagerie/flexiv_rizon4/LICENSE",
+      "distribution_allowed": true,
+      "files_count": 37,
+      "total_bytes": 5773457,
+      "lfs_pointer_files": [],
+      "sha256_primary": "5f04148a798ce823155fbf005cc633e95b5e5f9bdc91f5c2ca1cad56ffe6d13e",
+      "status": "converted",
+      "converted_glb": "tools/cache/flexiv_rizon4/flexiv_rizon4.glb",
+      "glb_bytes": 1186236,
+      "part_count": 8,
+      "joint_count": 7,
+      "clip_count": 0,
+      "error": null,
+      "retry_command": "python3 tools/convert_mjcf.py '../references/menagerie/flexiv_rizon4/flexiv_rizon4.xml' 'tools/cache/flexiv_rizon4' --name flexiv_rizon4 --timeout 120",
+      "validate": {
+        "nodes": 23,
+        "mesh_nodes": 14,
+        "meshes": 14,
+        "materials": 2,
+        "animations": 0,
+        "world_bbox_min": [
+          -0.1055,
+          -0.0,
+          -0.0825
+        ],
+        "world_bbox_max": [
+          0.096,
+          1.305,
+          0.1629
+        ]
+      }
+    },
+    {
+      "id": "flexiv_rizon4s",
+      "name": "flexiv_rizon4s",
+      "category": "arm",
+      "source_type": "mujoco_menagerie",
+      "source_repo": "https://github.com/google-deepmind/mujoco_menagerie",
+      "source_ref": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+      "path": "references/menagerie/flexiv_rizon4s",
+      "primary_file": "references/menagerie/flexiv_rizon4s/flexiv_rizon4s.xml",
+      "xml_files": [
+        "flexiv_rizon4s.xml",
+        "scene.xml"
+      ],
+      "license": "Apache-2.0",
+      "license_file": "references/menagerie/flexiv_rizon4s/LICENSE",
+      "distribution_allowed": true,
+      "files_count": 38,
+      "total_bytes": 5303231,
+      "lfs_pointer_files": [],
+      "sha256_primary": "5bd33931cca3ecff96c8c6a7cc3a44d58472e78fe8483c564613e34a5b508a37",
+      "status": "converted",
+      "converted_glb": "tools/cache/flexiv_rizon4s/flexiv_rizon4s.glb",
+      "glb_bytes": 1203272,
+      "part_count": 8,
+      "joint_count": 7,
+      "clip_count": 0,
+      "error": null,
+      "retry_command": "python3 tools/convert_mjcf.py '../references/menagerie/flexiv_rizon4s/flexiv_rizon4s.xml' 'tools/cache/flexiv_rizon4s' --name flexiv_rizon4s --timeout 120",
+      "validate": {
+        "nodes": 23,
+        "mesh_nodes": 14,
+        "meshes": 14,
+        "materials": 2,
+        "animations": 0,
+        "world_bbox_min": [
+          -0.1055,
+          -0.0,
+          -0.0825
+        ],
+        "world_bbox_max": [
+          0.139,
+          1.3049,
+          0.1629
+        ]
+      }
+    },
+    {
+      "id": "flybody",
+      "name": "flybody",
+      "category": "non_robot",
+      "source_type": "mujoco_menagerie",
+      "source_repo": "https://github.com/google-deepmind/mujoco_menagerie",
+      "source_ref": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+      "path": "references/menagerie/flybody",
+      "primary_file": "references/menagerie/flybody/fruitfly.xml",
+      "xml_files": [
+        "fruitfly.xml",
+        "scene.xml"
+      ],
+      "license": "Apache-2.0",
+      "license_file": "references/menagerie/flybody/LICENSE",
+      "distribution_allowed": true,
+      "files_count": 92,
+      "total_bytes": 143550108,
+      "lfs_pointer_files": [],
+      "sha256_primary": "7f72fdd82a53def8a09c70997f5a88e013ef1fdebbf58e0bdbb50d2181a4cc20",
+      "status": "converted",
+      "converted_glb": "tools/cache/flybody/flybody.glb",
+      "glb_bytes": 21633032,
+      "part_count": 67,
+      "joint_count": 103,
+      "clip_count": 0,
+      "error": null,
+      "retry_command": "python3 tools/convert_mjcf.py '../references/menagerie/flybody/fruitfly.xml' 'tools/cache/flybody' --name flybody --timeout 120",
+      "validate": {
+        "nodes": 153,
+        "mesh_nodes": 85,
+        "meshes": 85,
+        "materials": 8,
+        "animations": 0,
+        "world_bbox_min": [
+          -0.1998,
+          -0.1325,
+          -0.3058
+        ],
+        "world_bbox_max": [
+          0.1165,
+          0.0635,
+          0.3058
+        ]
+      }
+    },
+    {
+      "id": "fourier_n1",
+      "name": "fourier_n1",
+      "category": "humanoid",
+      "source_type": "mujoco_menagerie",
+      "source_repo": "https://github.com/google-deepmind/mujoco_menagerie",
+      "source_ref": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+      "path": "references/menagerie/fourier_n1",
+      "primary_file": "references/menagerie/fourier_n1/n1.xml",
+      "xml_files": [
+        "n1.xml",
+        "scene.xml"
+      ],
+      "license": "Apache-2.0",
+      "license_file": "references/menagerie/fourier_n1/LICENSE",
+      "distribution_allowed": true,
+      "files_count": 35,
+      "total_bytes": 65948341,
+      "lfs_pointer_files": [],
+      "sha256_primary": "9ad3a1f332e42483f22147dc7f0705acb2db2876d3c2c3a4a157a9dac161eb85",
+      "status": "converted",
+      "converted_glb": "tools/cache/fourier_n1/fourier_n1.glb",
+      "glb_bytes": 22938492,
+      "part_count": 29,
+      "joint_count": 24,
+      "clip_count": 0,
+      "error": null,
+      "retry_command": "python3 tools/convert_mjcf.py '../references/menagerie/fourier_n1/n1.xml' 'tools/cache/fourier_n1' --name fourier_n1 --timeout 120",
+      "validate": {
+        "nodes": 59,
+        "mesh_nodes": 29,
+        "meshes": 29,
+        "materials": 1,
+        "animations": 0,
+        "world_bbox_min": [
+          -0.075,
+          0.0005,
+          -0.2207
+        ],
+        "world_bbox_max": [
+          0.235,
+          1.2417,
+          0.2207
+        ]
+      }
+    },
+    {
+      "id": "franka_emika_panda",
+      "name": "franka_emika_panda",
+      "category": "arm",
+      "source_type": "mujoco_menagerie",
+      "source_repo": "https://github.com/google-deepmind/mujoco_menagerie",
+      "source_ref": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+      "path": "references/menagerie/franka_emika_panda",
+      "primary_file": "references/menagerie/franka_emika_panda/panda.xml",
+      "xml_files": [
+        "hand.xml",
+        "mjx_hand.xml",
+        "mjx_panda.xml",
+        "mjx_panda_nohand.xml",
+        "mjx_scene.xml",
+        "mjx_single_cube.xml",
+        "panda.xml",
+        "panda_nohand.xml",
+        "scene.xml"
+      ],
+      "license": "Apache-2.0",
+      "license_file": "references/menagerie/franka_emika_panda/LICENSE",
+      "distribution_allowed": true,
+      "files_count": 80,
+      "total_bytes": 36560830,
+      "lfs_pointer_files": [],
+      "sha256_primary": "c047a49f3c770ff2393e2a74f7e0fbd9d99080a305407254f8ff53ac053cde3b",
+      "status": "converted",
+      "converted_glb": "tools/cache/franka_emika_panda/franka_emika_panda.glb",
+      "glb_bytes": 10392332,
+      "part_count": 11,
+      "joint_count": 9,
+      "clip_count": 0,
+      "error": null,
+      "retry_command": "python3 tools/convert_mjcf.py '../references/menagerie/franka_emika_panda/panda.xml' 'tools/cache/franka_emika_panda' --name franka_emika_panda --timeout 120",
+      "validate": {
+        "nodes": 70,
+        "mesh_nodes": 58,
+        "meshes": 58,
+        "materials": 5,
+        "animations": 0,
+        "world_bbox_min": [
+          -0.1541,
+          -0.0,
+          -0.1299
+        ],
+        "world_bbox_max": [
+          0.1793,
+          1.1147,
+          0.1294
+        ]
+      }
+    },
+    {
+      "id": "franka_fr3",
+      "name": "franka_fr3",
+      "category": "arm",
+      "source_type": "mujoco_menagerie",
+      "source_repo": "https://github.com/google-deepmind/mujoco_menagerie",
+      "source_ref": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+      "path": "references/menagerie/franka_fr3",
+      "primary_file": "references/menagerie/franka_fr3/fr3.xml",
+      "xml_files": [
+        "fr3.xml",
+        "scene.xml"
+      ],
+      "license": "Apache-2.0",
+      "license_file": "references/menagerie/franka_fr3/LICENSE",
+      "distribution_allowed": true,
+      "files_count": 48,
+      "total_bytes": 59218074,
+      "lfs_pointer_files": [],
+      "sha256_primary": "8a2d8fdc9dd73b1226ca34de5517e7c7eb08b850b68c3d36d9e93b1b183b9b86",
+      "status": "converted",
+      "converted_glb": "tools/cache/franka_fr3/franka_fr3.glb",
+      "glb_bytes": 9781236,
+      "part_count": 8,
+      "joint_count": 7,
+      "clip_count": 0,
+      "error": null,
+      "retry_command": "python3 tools/convert_mjcf.py '../references/menagerie/franka_fr3/fr3.xml' 'tools/cache/franka_fr3' --name franka_fr3 --timeout 120",
+      "validate": {
+        "nodes": 38,
+        "mesh_nodes": 28,
+        "meshes": 28,
+        "materials": 7,
+        "animations": 0,
+        "world_bbox_min": [
+          -0.1541,
+          -0.0,
+          -0.1299
+        ],
+        "world_bbox_max": [
+          0.1693,
+          1.1149,
+          0.1294
+        ]
+      }
+    },
+    {
+      "id": "franka_fr3_duo",
+      "name": "franka_fr3_duo",
+      "category": "arm",
+      "source_type": "mujoco_menagerie",
+      "source_repo": "https://github.com/google-deepmind/mujoco_menagerie",
+      "source_ref": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+      "path": "references/menagerie/franka_fr3_duo",
+      "primary_file": "references/menagerie/franka_fr3_duo/fr3_duo_with_spine.xml",
+      "xml_files": [
+        "fr3_duo.xml",
+        "fr3_duo_with_spine.xml",
+        "scene.xml",
+        "scene_with_spine.xml"
+      ],
+      "license": "Apache-2.0",
+      "license_file": "references/menagerie/franka_fr3_duo/LICENSE",
+      "distribution_allowed": true,
+      "files_count": 71,
+      "total_bytes": 142484029,
+      "lfs_pointer_files": [],
+      "sha256_primary": "c9519941ccb47223ab3baaa5ce6b33d2143712fafd4917368627dbb21ebd3e0b",
+      "status": "converted",
+      "converted_glb": "tools/cache/franka_fr3_duo/franka_fr3_duo.glb",
+      "glb_bytes": 52797552,
+      "part_count": 18,
+      "joint_count": 14,
+      "clip_count": 0,
+      "error": null,
+      "retry_command": "python3 tools/convert_mjcf.py '../references/menagerie/franka_fr3_duo/fr3_duo_with_spine.xml' 'tools/cache/franka_fr3_duo' --name franka_fr3_duo --timeout 120",
+      "validate": {
+        "nodes": 112,
+        "mesh_nodes": 91,
+        "meshes": 91,
+        "materials": 8,
+        "animations": 0,
+        "world_bbox_min": [
+          -0.1367,
+          -0.0185,
+          -0.9453
+        ],
+        "world_bbox_max": [
+          0.4627,
+          0.8571,
+          0.9287
+        ]
+      }
+    },
+    {
+      "id": "franka_fr3_v2",
+      "name": "franka_fr3_v2",
+      "category": "arm",
+      "source_type": "mujoco_menagerie",
+      "source_repo": "https://github.com/google-deepmind/mujoco_menagerie",
+      "source_ref": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+      "path": "references/menagerie/franka_fr3_v2",
+      "primary_file": "references/menagerie/franka_fr3_v2/fr3v2.xml",
+      "xml_files": [
+        "fr3v2.xml",
+        "scene.xml"
+      ],
+      "license": "Apache-2.0",
+      "license_file": "references/menagerie/franka_fr3_v2/LICENSE",
+      "distribution_allowed": true,
+      "files_count": 66,
+      "total_bytes": 61659131,
+      "lfs_pointer_files": [],
+      "sha256_primary": "46f5b86f46d340ec7ba3a1354c659c1828385a465115cb88559850d483e86bd7",
+      "status": "converted",
+      "converted_glb": "tools/cache/franka_fr3_v2/franka_fr3_v2.glb",
+      "glb_bytes": 10598188,
+      "part_count": 8,
+      "joint_count": 7,
+      "clip_count": 0,
+      "error": null,
+      "retry_command": "python3 tools/convert_mjcf.py '../references/menagerie/franka_fr3_v2/fr3v2.xml' 'tools/cache/franka_fr3_v2' --name franka_fr3_v2 --timeout 120",
+      "validate": {
+        "nodes": 39,
+        "mesh_nodes": 28,
+        "meshes": 28,
+        "materials": 5,
+        "animations": 0,
+        "world_bbox_min": [
+          -0.1541,
+          -0.0,
+          -0.13
+        ],
+        "world_bbox_max": [
+          0.1693,
+          1.1145,
+          0.13
+        ]
+      }
+    },
+    {
+      "id": "google_barkour_v0",
+      "name": "google_barkour_v0",
+      "category": "quadruped",
+      "source_type": "mujoco_menagerie",
+      "source_repo": "https://github.com/google-deepmind/mujoco_menagerie",
+      "source_ref": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+      "path": "references/menagerie/google_barkour_v0",
+      "primary_file": "references/menagerie/google_barkour_v0/barkour_v0.xml",
+      "xml_files": [
+        "barkour_v0.xml",
+        "barkour_v0_mjx.xml",
+        "scene.xml",
+        "scene_barkour.xml",
+        "scene_mjx.xml"
+      ],
+      "license": "Apache-2.0",
+      "license_file": "references/menagerie/google_barkour_v0/LICENSE",
+      "distribution_allowed": true,
+      "files_count": 30,
+      "total_bytes": 12610510,
+      "lfs_pointer_files": [],
+      "sha256_primary": "73b4f298420acf81a91c39f0ec735ce65946a3e6a747f45931383b3db583d1c3",
+      "status": "converted",
+      "converted_glb": "tools/cache/google_barkour_v0/google_barkour_v0.glb",
+      "glb_bytes": 2482656,
+      "part_count": 10,
+      "joint_count": 13,
+      "clip_count": 0,
+      "error": null,
+      "retry_command": "python3 tools/convert_mjcf.py '../references/menagerie/google_barkour_v0/barkour_v0.xml' 'tools/cache/google_barkour_v0' --name google_barkour_v0 --timeout 120",
+      "validate": {
+        "nodes": 28,
+        "mesh_nodes": 14,
+        "meshes": 14,
+        "materials": 1,
+        "animations": 0,
+        "world_bbox_min": [
+          -0.466,
+          -0.0523,
+          -0.1582
+        ],
+        "world_bbox_max": [
+          0.2541,
+          0.1756,
+          0.1624
+        ]
+      }
+    },
+    {
+      "id": "google_barkour_vb",
+      "name": "google_barkour_vb",
+      "category": "quadruped",
+      "source_type": "mujoco_menagerie",
+      "source_repo": "https://github.com/google-deepmind/mujoco_menagerie",
+      "source_ref": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+      "path": "references/menagerie/google_barkour_vb",
+      "primary_file": "references/menagerie/google_barkour_vb/barkour_vb.xml",
+      "xml_files": [
+        "barkour_vb.xml",
+        "barkour_vb_mjx.xml",
+        "scene.xml",
+        "scene_hfield_mjx.xml",
+        "scene_mjx.xml"
+      ],
+      "license": "Apache-2.0",
+      "license_file": "references/menagerie/google_barkour_vb/LICENSE",
+      "distribution_allowed": true,
+      "files_count": 22,
+      "total_bytes": 6165718,
+      "lfs_pointer_files": [],
+      "sha256_primary": "19fb3912f95bb15e6b913082038ca76da90e59e759d3b007dfc17b40dfa5a8f2",
+      "status": "converted",
+      "converted_glb": "tools/cache/google_barkour_vb/google_barkour_vb.glb",
+      "glb_bytes": 2408720,
+      "part_count": 13,
+      "joint_count": 13,
+      "clip_count": 0,
+      "error": null,
+      "retry_command": "python3 tools/convert_mjcf.py '../references/menagerie/google_barkour_vb/barkour_vb.xml' 'tools/cache/google_barkour_vb' --name google_barkour_vb --timeout 120",
+      "validate": {
+        "nodes": 41,
+        "mesh_nodes": 25,
+        "meshes": 25,
+        "materials": 1,
+        "animations": 0,
+        "world_bbox_min": [
+          -0.4741,
+          -0.0955,
+          -0.2089
+        ],
+        "world_bbox_max": [
+          0.3239,
+          0.1455,
+          0.2104
+        ]
+      }
+    },
+    {
+      "id": "google_robot",
+      "name": "google_robot",
+      "category": "other_robot",
+      "source_type": "mujoco_menagerie",
+      "source_repo": "https://github.com/google-deepmind/mujoco_menagerie",
+      "source_ref": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+      "path": "references/menagerie/google_robot",
+      "primary_file": "references/menagerie/google_robot/robot.xml",
+      "xml_files": [
+        "robot.xml",
+        "scene.xml"
+      ],
+      "license": "Apache-2.0",
+      "license_file": "references/menagerie/google_robot/LICENSE",
+      "distribution_allowed": true,
+      "files_count": 56,
+      "total_bytes": 7345748,
+      "lfs_pointer_files": [],
+      "sha256_primary": "8e8ba83d8f72578296c48451fd5ca02d3cc83cd5c0b4810f235c0b63b5a4a57e",
+      "status": "converted",
+      "converted_glb": "tools/cache/google_robot/google_robot.glb",
+      "glb_bytes": 264892,
+      "part_count": 12,
+      "joint_count": 9,
+      "clip_count": 0,
+      "error": null,
+      "retry_command": "python3 tools/convert_mjcf.py '../references/menagerie/google_robot/robot.xml' 'tools/cache/google_robot' --name google_robot --timeout 120",
+      "validate": {
+        "nodes": 29,
+        "mesh_nodes": 16,
+        "meshes": 16,
+        "materials": 3,
+        "animations": 0,
+        "world_bbox_min": [
+          -0.3986,
+          -0.0022,
+          -0.1957
+        ],
+        "world_bbox_max": [
+          0.1914,
+          1.783,
+          0.4446
+        ]
+      }
+    },
+    {
+      "id": "hello_robot_stretch",
+      "name": "hello_robot_stretch",
+      "category": "other_robot",
+      "source_type": "mujoco_menagerie",
+      "source_repo": "https://github.com/google-deepmind/mujoco_menagerie",
+      "source_ref": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+      "path": "references/menagerie/hello_robot_stretch",
+      "primary_file": "references/menagerie/hello_robot_stretch/stretch.xml",
+      "xml_files": [
+        "scene.xml",
+        "stretch.xml"
+      ],
+      "license": "BSD-3-Clause",
+      "license_file": "references/menagerie/hello_robot_stretch/LICENSE",
+      "distribution_allowed": true,
+      "files_count": 83,
+      "total_bytes": 77290260,
+      "lfs_pointer_files": [],
+      "sha256_primary": "4f33408242b90acbe4ca0f4b544ca5efae4f423c92ef71358f0977ec0b03a316",
+      "status": "converted",
+      "converted_glb": "tools/cache/hello_robot_stretch/hello_robot_stretch.glb",
+      "glb_bytes": 17143312,
+      "part_count": 24,
+      "joint_count": 18,
+      "clip_count": 0,
+      "error": null,
+      "retry_command": "python3 tools/convert_mjcf.py '../references/menagerie/hello_robot_stretch/stretch.xml' 'tools/cache/hello_robot_stretch' --name hello_robot_stretch --timeout 120",
+      "validate": {
+        "nodes": 91,
+        "mesh_nodes": 64,
+        "meshes": 64,
+        "materials": 26,
+        "animations": 0,
+        "world_bbox_min": [
+          -0.2765,
+          0.0,
+          -0.1715
+        ],
+        "world_bbox_max": [
+          0.0508,
+          1.4104,
+          0.3677
+        ]
+      }
+    },
+    {
+      "id": "hello_robot_stretch_3",
+      "name": "hello_robot_stretch_3",
+      "category": "other_robot",
+      "source_type": "mujoco_menagerie",
+      "source_repo": "https://github.com/google-deepmind/mujoco_menagerie",
+      "source_ref": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+      "path": "references/menagerie/hello_robot_stretch_3",
+      "primary_file": "references/menagerie/hello_robot_stretch_3/stretch.xml",
+      "xml_files": [
+        "scene.xml",
+        "stretch.xml"
+      ],
+      "license": "Apache-2.0",
+      "license_file": "references/menagerie/hello_robot_stretch_3/LICENSE",
+      "distribution_allowed": true,
+      "files_count": 116,
+      "total_bytes": 80123536,
+      "lfs_pointer_files": [],
+      "sha256_primary": "154088989df3b3d01a184b8e2df7cb82481efcd532f2498719acf1d77f001a6d",
+      "status": "converted",
+      "converted_glb": "tools/cache/hello_robot_stretch_3/hello_robot_stretch_3.glb",
+      "glb_bytes": 17376396,
+      "part_count": 31,
+      "joint_count": 21,
+      "clip_count": 0,
+      "error": null,
+      "retry_command": "python3 tools/convert_mjcf.py '../references/menagerie/hello_robot_stretch_3/stretch.xml' 'tools/cache/hello_robot_stretch_3' --name hello_robot_stretch_3 --timeout 120",
+      "validate": {
+        "nodes": 113,
+        "mesh_nodes": 75,
+        "meshes": 75,
+        "materials": 30,
+        "animations": 0,
+        "world_bbox_min": [
+          -0.2765,
+          0.0,
+          -0.1715
+        ],
+        "world_bbox_max": [
+          0.0508,
+          1.4104,
+          0.4218
+        ]
+      }
+    },
+    {
+      "id": "i2rt_yam",
+      "name": "i2rt_yam",
+      "category": "arm",
+      "source_type": "mujoco_menagerie",
+      "source_repo": "https://github.com/google-deepmind/mujoco_menagerie",
+      "source_ref": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+      "path": "references/menagerie/i2rt_yam",
+      "primary_file": "references/menagerie/i2rt_yam/yam_linear_4310.xml",
+      "xml_files": [
+        "scene.xml",
+        "scene_linear_4310.xml",
+        "yam.xml",
+        "yam_linear_4310.xml"
+      ],
+      "license": "MIT",
+      "license_file": "references/menagerie/i2rt_yam/LICENSE",
+      "distribution_allowed": true,
+      "files_count": 30,
+      "total_bytes": 9015012,
+      "lfs_pointer_files": [],
+      "sha256_primary": "3d8d9b1f1e862830d4bc21b77572742338e3e4099c4762809919ddc77235211f",
+      "status": "converted",
+      "converted_glb": "tools/cache/i2rt_yam/i2rt_yam.glb",
+      "glb_bytes": 1895020,
+      "part_count": 9,
+      "joint_count": 8,
+      "clip_count": 0,
+      "error": null,
+      "retry_command": "python3 tools/convert_mjcf.py '../references/menagerie/i2rt_yam/yam_linear_4310.xml' 'tools/cache/i2rt_yam' --name i2rt_yam --timeout 120",
+      "validate": {
+        "nodes": 31,
+        "mesh_nodes": 17,
+        "meshes": 17,
+        "materials": 2,
+        "animations": 0,
+        "world_bbox_min": [
+          -0.2755,
+          -0.01,
+          -0.1
+        ],
+        "world_bbox_max": [
+          0.2571,
+          0.2565,
+          0.1
+        ]
+      }
+    },
+    {
+      "id": "iit_softfoot",
+      "name": "iit_softfoot",
+      "category": "quadruped",
+      "source_type": "mujoco_menagerie",
+      "source_repo": "https://github.com/google-deepmind/mujoco_menagerie",
+      "source_ref": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+      "path": "references/menagerie/iit_softfoot",
+      "primary_file": "references/menagerie/iit_softfoot/softfoot.xml",
+      "xml_files": [
+        "scene.xml",
+        "softfoot.xml"
+      ],
+      "license": "BSD-3-Clause",
+      "license_file": "references/menagerie/iit_softfoot/LICENSE",
+      "distribution_allowed": true,
+      "files_count": 16,
+      "total_bytes": 3608480,
+      "lfs_pointer_files": [],
+      "sha256_primary": "8783502ac1e336a7e154b0a0fbf255473beed9115a0900e6f42549b753a1a5d3",
+      "status": "converted",
+      "converted_glb": "tools/cache/iit_softfoot/iit_softfoot.glb",
+      "glb_bytes": 3786156,
+      "part_count": 46,
+      "joint_count": 92,
+      "clip_count": 0,
+      "error": null,
+      "retry_command": "python3 tools/convert_mjcf.py '../references/menagerie/iit_softfoot/softfoot.xml' 'tools/cache/iit_softfoot' --name iit_softfoot --timeout 120",
+      "validate": {
+        "nodes": 101,
+        "mesh_nodes": 51,
+        "meshes": 51,
+        "materials": 2,
+        "animations": 0,
+        "world_bbox_min": [
+          -0.0964,
+          -0.1061,
+          -0.0536
+        ],
+        "world_bbox_max": [
+          0.1771,
+          -0.064,
+          0.0536
+        ]
+      }
+    },
+    {
+      "id": "kinova_gen3",
+      "name": "kinova_gen3",
+      "category": "arm",
+      "source_type": "mujoco_menagerie",
+      "source_repo": "https://github.com/google-deepmind/mujoco_menagerie",
+      "source_ref": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+      "path": "references/menagerie/kinova_gen3",
+      "primary_file": "references/menagerie/kinova_gen3/gen3.xml",
+      "xml_files": [
+        "gen3.xml",
+        "scene.xml"
+      ],
+      "license": "BSD-3-Clause",
+      "license_file": "references/menagerie/kinova_gen3/LICENSE",
+      "distribution_allowed": true,
+      "files_count": 15,
+      "total_bytes": 7400523,
+      "lfs_pointer_files": [],
+      "sha256_primary": "7eb65b8238a649ee3d39d5826f27a091d2e6a6cbb53e179a006b2201dae64438",
+      "status": "converted",
+      "converted_glb": "tools/cache/kinova_gen3/kinova_gen3.glb",
+      "glb_bytes": 1576716,
+      "part_count": 8,
+      "joint_count": 7,
+      "clip_count": 0,
+      "error": null,
+      "retry_command": "python3 tools/convert_mjcf.py '../references/menagerie/kinova_gen3/gen3.xml' 'tools/cache/kinova_gen3' --name kinova_gen3 --timeout 120",
+      "validate": {
+        "nodes": 17,
+        "mesh_nodes": 8,
+        "meshes": 8,
+        "materials": 1,
+        "animations": 0,
+        "world_bbox_min": [
+          -0.0464,
+          -0.0,
+          -0.0498
+        ],
+        "world_bbox_max": [
+          0.0464,
+          1.1903,
+          0.078
+        ]
+      }
+    },
+    {
+      "id": "kuka_iiwa_14",
+      "name": "kuka_iiwa_14",
+      "category": "arm",
+      "source_type": "mujoco_menagerie",
+      "source_repo": "https://github.com/google-deepmind/mujoco_menagerie",
+      "source_ref": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+      "path": "references/menagerie/kuka_iiwa_14",
+      "primary_file": "references/menagerie/kuka_iiwa_14/iiwa14.xml",
+      "xml_files": [
+        "iiwa14.xml",
+        "scene.xml"
+      ],
+      "license": "BSD-3-Clause",
+      "license_file": "references/menagerie/kuka_iiwa_14/LICENSE",
+      "distribution_allowed": true,
+      "files_count": 19,
+      "total_bytes": 7155813,
+      "lfs_pointer_files": [],
+      "sha256_primary": "14f76300c04ebb55765f47819a68b1243c0122903727b3de6de2317c2f62b517",
+      "status": "converted",
+      "converted_glb": "tools/cache/kuka_iiwa_14/kuka_iiwa_14.glb",
+      "glb_bytes": 1389196,
+      "part_count": 8,
+      "joint_count": 7,
+      "clip_count": 0,
+      "error": null,
+      "retry_command": "python3 tools/convert_mjcf.py '../references/menagerie/kuka_iiwa_14/iiwa14.xml' 'tools/cache/kuka_iiwa_14' --name kuka_iiwa_14 --timeout 120",
+      "validate": {
+        "nodes": 24,
+        "mesh_nodes": 15,
+        "meshes": 15,
+        "materials": 4,
+        "animations": 0,
+        "world_bbox_min": [
+          -0.136,
+          -0.0,
+          -0.1321
+        ],
+        "world_bbox_max": [
+          0.1212,
+          1.306,
+          0.1214
+        ]
+      }
+    },
+    {
+      "id": "leap_hand",
+      "name": "leap_hand",
+      "category": "gripper",
+      "source_type": "mujoco_menagerie",
+      "source_repo": "https://github.com/google-deepmind/mujoco_menagerie",
+      "source_ref": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+      "path": "references/menagerie/leap_hand",
+      "primary_file": "references/menagerie/leap_hand/left_hand.xml",
+      "xml_files": [
+        "left_hand.xml",
+        "right_hand.xml",
+        "scene_left.xml",
+        "scene_right.xml"
+      ],
+      "license": "MIT",
+      "license_file": "references/menagerie/leap_hand/LICENSE",
+      "distribution_allowed": true,
+      "files_count": 22,
+      "total_bytes": 15598261,
+      "lfs_pointer_files": [],
+      "sha256_primary": "aed631597451a7fe4e81f26887ddb07634dc9500c896f19308e1a531cdf31488",
+      "status": "converted",
+      "converted_glb": "tools/cache/leap_hand/leap_hand.glb",
+      "glb_bytes": 6932032,
+      "part_count": 17,
+      "joint_count": 16,
+      "clip_count": 0,
+      "error": null,
+      "retry_command": "python3 tools/convert_mjcf.py '../references/menagerie/leap_hand/left_hand.xml' 'tools/cache/leap_hand' --name leap_hand --timeout 120",
+      "validate": {
+        "nodes": 35,
+        "mesh_nodes": 17,
+        "meshes": 17,
+        "materials": 1,
+        "animations": 0,
+        "world_bbox_min": [
+          -0.1764,
+          0.0492,
+          -0.2176
+        ],
+        "world_bbox_max": [
+          0.0505,
+          0.1126,
+          0.0084
+        ]
+      }
+    },
+    {
+      "id": "low_cost_robot_arm",
+      "name": "low_cost_robot_arm",
+      "category": "arm",
+      "source_type": "mujoco_menagerie",
+      "source_repo": "https://github.com/google-deepmind/mujoco_menagerie",
+      "source_ref": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+      "path": "references/menagerie/low_cost_robot_arm",
+      "primary_file": "references/menagerie/low_cost_robot_arm/low_cost_robot_arm.xml",
+      "xml_files": [
+        "low_cost_robot_arm.xml",
+        "scene.xml"
+      ],
+      "license": "Apache-2.0",
+      "license_file": "references/menagerie/low_cost_robot_arm/LICENSE",
+      "distribution_allowed": true,
+      "files_count": 28,
+      "total_bytes": 7270701,
+      "lfs_pointer_files": [],
+      "sha256_primary": "30a8641f3187e3633b0251d71d1589913a5a3bd8464ae29d21ef0398b8cf3649",
+      "status": "converted",
+      "converted_glb": "tools/cache/low_cost_robot_arm/low_cost_robot_arm.glb",
+      "glb_bytes": 1564620,
+      "part_count": 7,
+      "joint_count": 6,
+      "clip_count": 0,
+      "error": null,
+      "retry_command": "python3 tools/convert_mjcf.py '../references/menagerie/low_cost_robot_arm/low_cost_robot_arm.xml' 'tools/cache/low_cost_robot_arm' --name low_cost_robot_arm --timeout 120",
+      "validate": {
+        "nodes": 21,
+        "mesh_nodes": 13,
+        "meshes": 13,
+        "materials": 2,
+        "animations": 0,
+        "world_bbox_min": [
+          -0.2171,
+          0.0,
+          -0.091
+        ],
+        "world_bbox_max": [
+          0.08,
+          0.1851,
+          0.0675
+        ]
+      }
+    },
+    {
+      "id": "ms_human_700",
+      "name": "ms_human_700",
+      "category": "humanoid",
+      "source_type": "mujoco_menagerie",
+      "source_repo": "https://github.com/google-deepmind/mujoco_menagerie",
+      "source_ref": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+      "path": "references/menagerie/ms_human_700",
+      "primary_file": "references/menagerie/ms_human_700/MS-Human-700.xml",
+      "xml_files": [
+        "MS-Human-700-Locomotion.xml",
+        "MS-Human-700-Manipulation.xml",
+        "MS-Human-700.xml",
+        "scene.xml",
+        "scene_locomotion.xml",
+        "scene_manipulation.xml"
+      ],
+      "license": "Apache-2.0",
+      "license_file": "references/menagerie/ms_human_700/LICENSE",
+      "distribution_allowed": true,
+      "files_count": 251,
+      "total_bytes": 27843681,
+      "lfs_pointer_files": [],
+      "sha256_primary": "93a45f651f28e0910f51de69d7f513e750d7e4505af8e674964f22e30a30148e",
+      "status": "converted",
+      "converted_glb": "tools/cache/ms_human_700/ms_human_700.glb",
+      "glb_bytes": 4007356,
+      "part_count": 69,
+      "joint_count": 36,
+      "clip_count": 0,
+      "error": null,
+      "retry_command": "python3 tools/convert_mjcf.py '../references/menagerie/ms_human_700/MS-Human-700.xml' 'tools/cache/ms_human_700' --name ms_human_700 --timeout 120",
+      "validate": {
+        "nodes": 209,
+        "mesh_nodes": 128,
+        "meshes": 128,
+        "materials": 1,
+        "animations": 0,
+        "world_bbox_min": [
+          -0.1776,
+          0.013,
+          -0.218
+        ],
+        "world_bbox_max": [
+          0.1407,
+          1.6211,
+          0.218
+        ]
+      }
+    },
+    {
+      "id": "pal_talos",
+      "name": "pal_talos",
+      "category": "humanoid",
+      "source_type": "mujoco_menagerie",
+      "source_repo": "https://github.com/google-deepmind/mujoco_menagerie",
+      "source_ref": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+      "path": "references/menagerie/pal_talos",
+      "primary_file": "references/menagerie/pal_talos/talos.xml",
+      "xml_files": [
+        "scene_motor.xml",
+        "scene_position.xml",
+        "talos.xml",
+        "talos_motor.xml",
+        "talos_position.xml"
+      ],
+      "license": "Apache-2.0",
+      "license_file": "references/menagerie/pal_talos/LICENSE",
+      "distribution_allowed": true,
+      "files_count": 58,
+      "total_bytes": 9953217,
+      "lfs_pointer_files": [],
+      "sha256_primary": "301bdb7db45138030491b47f3c5754b81996df6f52fddc26ce67c4426146ba61",
+      "status": "converted",
+      "converted_glb": "tools/cache/pal_talos/pal_talos.glb",
+      "glb_bytes": 4226852,
+      "part_count": 45,
+      "joint_count": 45,
+      "clip_count": 0,
+      "error": null,
+      "retry_command": "python3 tools/convert_mjcf.py '../references/menagerie/pal_talos/talos.xml' 'tools/cache/pal_talos' --name pal_talos --timeout 120",
+      "validate": {
+        "nodes": 94,
+        "mesh_nodes": 48,
+        "meshes": 48,
+        "materials": 4,
+        "animations": 0,
+        "world_bbox_min": [
+          -0.2136,
+          0.0166,
+          -0.379
+        ],
+        "world_bbox_max": [
+          0.1175,
+          1.7733,
+          0.379
+        ]
+      }
+    },
+    {
+      "id": "pal_tiago",
+      "name": "pal_tiago",
+      "category": "humanoid",
+      "source_type": "mujoco_menagerie",
+      "source_repo": "https://github.com/google-deepmind/mujoco_menagerie",
+      "source_ref": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+      "path": "references/menagerie/pal_tiago",
+      "primary_file": "references/menagerie/pal_tiago/tiago.xml",
+      "xml_files": [
+        "scene_motor.xml",
+        "scene_position.xml",
+        "scene_velocity.xml",
+        "tiago.xml",
+        "tiago_motor.xml",
+        "tiago_position.xml",
+        "tiago_velocity.xml"
+      ],
+      "license": "Apache-2.0",
+      "license_file": "references/menagerie/pal_tiago/LICENSE",
+      "distribution_allowed": true,
+      "files_count": 31,
+      "total_bytes": 5748464,
+      "lfs_pointer_files": [],
+      "sha256_primary": "84e031e83424c71bb5ae858947503a6eed72a63c569f85d562e8ce537bea93a1",
+      "status": "converted",
+      "converted_glb": "tools/cache/pal_tiago/pal_tiago.glb",
+      "glb_bytes": 2191852,
+      "part_count": 23,
+      "joint_count": 23,
+      "clip_count": 0,
+      "error": null,
+      "retry_command": "python3 tools/convert_mjcf.py '../references/menagerie/pal_tiago/tiago.xml' 'tools/cache/pal_tiago' --name pal_tiago --timeout 120",
+      "validate": {
+        "nodes": 55,
+        "mesh_nodes": 31,
+        "meshes": 31,
+        "materials": 6,
+        "animations": 0,
+        "world_bbox_min": [
+          -0.269,
+          -0.0001,
+          -0.269
+        ],
+        "world_bbox_max": [
+          0.2649,
+          1.1115,
+          1.0298
+        ]
+      }
+    },
+    {
+      "id": "pal_tiago_dual",
+      "name": "pal_tiago_dual",
+      "category": "humanoid",
+      "source_type": "mujoco_menagerie",
+      "source_repo": "https://github.com/google-deepmind/mujoco_menagerie",
+      "source_ref": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+      "path": "references/menagerie/pal_tiago_dual",
+      "primary_file": "references/menagerie/pal_tiago_dual/tiago_dual.xml",
+      "xml_files": [
+        "scene_motor.xml",
+        "scene_position.xml",
+        "scene_velocity.xml",
+        "tiago_dual.xml",
+        "tiago_dual_motor.xml",
+        "tiago_dual_position.xml",
+        "tiago_dual_velocity.xml"
+      ],
+      "license": "Apache-2.0",
+      "license_file": "references/menagerie/pal_tiago_dual/LICENSE",
+      "distribution_allowed": true,
+      "files_count": 32,
+      "total_bytes": 7833118,
+      "lfs_pointer_files": [],
+      "sha256_primary": "2f7d344bd30e9fcb2657a7027db3a2edde3b60db4495173aab439288758a2bae",
+      "status": "converted",
+      "converted_glb": "tools/cache/pal_tiago_dual/pal_tiago_dual.glb",
+      "glb_bytes": 4024460,
+      "part_count": 26,
+      "joint_count": 26,
+      "clip_count": 0,
+      "error": null,
+      "retry_command": "python3 tools/convert_mjcf.py '../references/menagerie/pal_tiago_dual/tiago_dual.xml' 'tools/cache/pal_tiago_dual' --name pal_tiago_dual --timeout 120",
+      "validate": {
+        "nodes": 59,
+        "mesh_nodes": 32,
+        "meshes": 32,
+        "materials": 6,
+        "animations": 0,
+        "world_bbox_min": [
+          -0.3581,
+          0.0003,
+          -1.2338
+        ],
+        "world_bbox_max": [
+          0.3581,
+          1.0892,
+          1.2338
+        ]
+      }
+    },
+    {
+      "id": "pndbotics_adam_lite",
+      "name": "pndbotics_adam_lite",
+      "category": "humanoid",
+      "source_type": "mujoco_menagerie",
+      "source_repo": "https://github.com/google-deepmind/mujoco_menagerie",
+      "source_ref": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+      "path": "references/menagerie/pndbotics_adam_lite",
+      "primary_file": "references/menagerie/pndbotics_adam_lite/adam_lite.xml",
+      "xml_files": [
+        "adam_lite.xml",
+        "scene.xml"
+      ],
+      "license": "MIT",
+      "license_file": "references/menagerie/pndbotics_adam_lite/LICENSE",
+      "distribution_allowed": true,
+      "files_count": 86,
+      "total_bytes": 177979957,
+      "lfs_pointer_files": [],
+      "sha256_primary": "868ac99a5214d215f008ca75a86be6d696cdcfff3b1b5acabf7d3463e76656fb",
+      "status": "converted",
+      "converted_glb": "tools/cache/pndbotics_adam_lite/pndbotics_adam_lite.glb",
+      "glb_bytes": 38854228,
+      "part_count": 26,
+      "joint_count": 26,
+      "clip_count": 0,
+      "error": null,
+      "retry_command": "python3 tools/convert_mjcf.py '../references/menagerie/pndbotics_adam_lite/adam_lite.xml' 'tools/cache/pndbotics_adam_lite' --name pndbotics_adam_lite --timeout 120",
+      "validate": {
+        "nodes": 100,
+        "mesh_nodes": 73,
+        "meshes": 73,
+        "materials": 3,
+        "animations": 0,
+        "world_bbox_min": [
+          -0.112,
+          0.0021,
+          -0.278
+        ],
+        "world_bbox_max": [
+          0.1888,
+          1.6716,
+          0.277
+        ]
+      }
+    },
+    {
+      "id": "rainbow_robotics_rby1",
+      "name": "rainbow_robotics_rby1",
+      "category": "humanoid",
+      "source_type": "mujoco_menagerie",
+      "source_repo": "https://github.com/google-deepmind/mujoco_menagerie",
+      "source_ref": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+      "path": "references/menagerie/rainbow_robotics_rby1",
+      "primary_file": "references/menagerie/rainbow_robotics_rby1/rby1m_1.2.xml",
+      "xml_files": [
+        "rby1a_1.2.xml",
+        "rby1a_1.2_no_gripper.xml",
+        "rby1m_1.2.xml",
+        "rby1m_1.2_no_gripper.xml",
+        "rby1m_1.3.xml",
+        "scene_rby1a_1.2.xml",
+        "scene_rby1a_1.2_no_gripper.xml",
+        "scene_rby1m_1.2.xml",
+        "scene_rby1m_1.2_no_gripper.xml",
+        "scene_rby1m_1.3.xml"
+      ],
+      "license": "Apache-2.0",
+      "license_file": "references/menagerie/rainbow_robotics_rby1/LICENSE",
+      "distribution_allowed": true,
+      "files_count": 84,
+      "total_bytes": 127098117,
+      "lfs_pointer_files": [],
+      "sha256_primary": "e4e03716431e5e42ada521dd40775837c5067ed02abdacd6d74beda7c7426848",
+      "status": "converted",
+      "converted_glb": "tools/cache/rainbow_robotics_rby1/rainbow_robotics_rby1.glb",
+      "glb_bytes": 4058968,
+      "part_count": 32,
+      "joint_count": 29,
+      "clip_count": 0,
+      "error": null,
+      "retry_command": "python3 tools/convert_mjcf.py '../references/menagerie/rainbow_robotics_rby1/rby1m_1.2.xml' 'tools/cache/rainbow_robotics_rby1' --name rainbow_robotics_rby1 --timeout 120",
+      "validate": {
+        "nodes": 90,
+        "mesh_nodes": 57,
+        "meshes": 57,
+        "materials": 16,
+        "animations": 0,
+        "world_bbox_min": [
+          -0.3346,
+          0.0,
+          -0.29
+        ],
+        "world_bbox_max": [
+          0.328,
+          1.535,
+          0.29
+        ]
+      }
+    },
+    {
+      "id": "realsense_d435i",
+      "name": "realsense_d435i",
+      "category": "sensor",
+      "source_type": "mujoco_menagerie",
+      "source_repo": "https://github.com/google-deepmind/mujoco_menagerie",
+      "source_ref": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+      "path": "references/menagerie/realsense_d435i",
+      "primary_file": "references/menagerie/realsense_d435i/d435i.xml",
+      "xml_files": [
+        "d435i.xml"
+      ],
+      "license": "Apache-2.0",
+      "license_file": "references/menagerie/realsense_d435i/LICENSE",
+      "distribution_allowed": true,
+      "files_count": 14,
+      "total_bytes": 46103263,
+      "lfs_pointer_files": [],
+      "sha256_primary": "2282fd6d0844931ac6a70f5cca32f62341b15c9c4bd118c20a69137b9a40134d",
+      "status": "converted",
+      "converted_glb": "tools/cache/realsense_d435i/realsense_d435i.glb",
+      "glb_bytes": 14345144,
+      "part_count": 1,
+      "joint_count": 0,
+      "clip_count": 0,
+      "error": null,
+      "retry_command": "python3 tools/convert_mjcf.py '../references/menagerie/realsense_d435i/d435i.xml' 'tools/cache/realsense_d435i' --name realsense_d435i --timeout 120",
+      "validate": {
+        "nodes": 11,
+        "mesh_nodes": 9,
+        "meshes": 9,
+        "materials": 7,
+        "animations": 0,
+        "world_bbox_min": [
+          -0.0449,
+          -0.0251,
+          -0.0125
+        ],
+        "world_bbox_max": [
+          0.045,
+          0.0,
+          0.0125
+        ]
+      }
+    },
+    {
+      "id": "rethink_robotics_sawyer",
+      "name": "rethink_robotics_sawyer",
+      "category": "arm",
+      "source_type": "mujoco_menagerie",
+      "source_repo": "https://github.com/google-deepmind/mujoco_menagerie",
+      "source_ref": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+      "path": "references/menagerie/rethink_robotics_sawyer",
+      "primary_file": "references/menagerie/rethink_robotics_sawyer/sawyer.xml",
+      "xml_files": [
+        "sawyer.xml",
+        "scene.xml"
+      ],
+      "license": "Apache-2.0",
+      "license_file": "references/menagerie/rethink_robotics_sawyer/LICENSE",
+      "distribution_allowed": true,
+      "files_count": 55,
+      "total_bytes": 31990771,
+      "lfs_pointer_files": [],
+      "sha256_primary": "6924e16be42efed14a50225db0c44e97d8772e156795a49f8e10cd88acff1e2a",
+      "status": "converted",
+      "converted_glb": "tools/cache/rethink_robotics_sawyer/rethink_robotics_sawyer.glb",
+      "glb_bytes": 6267636,
+      "part_count": 9,
+      "joint_count": 7,
+      "clip_count": 0,
+      "error": null,
+      "retry_command": "python3 tools/convert_mjcf.py '../references/menagerie/rethink_robotics_sawyer/sawyer.xml' 'tools/cache/rethink_robotics_sawyer' --name rethink_robotics_sawyer --timeout 120",
+      "validate": {
+        "nodes": 58,
+        "mesh_nodes": 48,
+        "meshes": 48,
+        "materials": 13,
+        "animations": 0,
+        "world_bbox_min": [
+          -0.1052,
+          -0.0,
+          -0.2458
+        ],
+        "world_bbox_max": [
+          1.0155,
+          0.61,
+          0.128
+        ]
+      }
+    },
+    {
+      "id": "robot_soccer_kit",
+      "name": "robot_soccer_kit",
+      "category": "quadruped",
+      "source_type": "mujoco_menagerie",
+      "source_repo": "https://github.com/google-deepmind/mujoco_menagerie",
+      "source_ref": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+      "path": "references/menagerie/robot_soccer_kit",
+      "primary_file": "references/menagerie/robot_soccer_kit/robot_soccer_kit.xml",
+      "xml_files": [
+        "robot_soccer_kit.xml",
+        "scene.xml"
+      ],
+      "license": "MIT",
+      "license_file": "references/menagerie/robot_soccer_kit/LICENSE",
+      "distribution_allowed": true,
+      "files_count": 38,
+      "total_bytes": 6608058,
+      "lfs_pointer_files": [],
+      "sha256_primary": "a1199aac15f36098a4bf5ce021b9077a49c0660cccf80ae1d5e2e95a55aadc71",
+      "status": "converted",
+      "converted_glb": "tools/cache/robot_soccer_kit/robot_soccer_kit.glb",
+      "glb_bytes": 18365896,
+      "part_count": 65,
+      "joint_count": 65,
+      "clip_count": 0,
+      "error": null,
+      "retry_command": "python3 tools/convert_mjcf.py '../references/menagerie/robot_soccer_kit/robot_soccer_kit.xml' 'tools/cache/robot_soccer_kit' --name robot_soccer_kit --timeout 120",
+      "validate": {
+        "nodes": 369,
+        "mesh_nodes": 303,
+        "meshes": 303,
+        "materials": 29,
+        "animations": 0,
+        "world_bbox_min": [
+          -0.0851,
+          0.0073,
+          -0.0823
+        ],
+        "world_bbox_max": [
+          0.0851,
+          0.0895,
+          0.0761
+        ]
+      }
+    },
+    {
+      "id": "robotiq_2f85",
+      "name": "robotiq_2f85",
+      "category": "gripper",
+      "source_type": "mujoco_menagerie",
+      "source_repo": "https://github.com/google-deepmind/mujoco_menagerie",
+      "source_ref": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+      "path": "references/menagerie/robotiq_2f85",
+      "primary_file": "references/menagerie/robotiq_2f85/2f85.xml",
+      "xml_files": [
+        "2f85.xml",
+        "scene.xml"
+      ],
+      "license": "BSD",
+      "license_file": "references/menagerie/robotiq_2f85/LICENSE",
+      "distribution_allowed": true,
+      "files_count": 14,
+      "total_bytes": 4340145,
+      "lfs_pointer_files": [],
+      "sha256_primary": "d48aca5f9151798ffd38111ce4e8b2081f3ec2d4f525161b33643451580010de",
+      "status": "converted",
+      "converted_glb": "tools/cache/robotiq_2f85/robotiq_2f85.glb",
+      "glb_bytes": 1250256,
+      "part_count": 14,
+      "joint_count": 8,
+      "clip_count": 0,
+      "error": null,
+      "retry_command": "python3 tools/convert_mjcf.py '../references/menagerie/robotiq_2f85/2f85.xml' 'tools/cache/robotiq_2f85' --name robotiq_2f85 --timeout 120",
+      "validate": {
+        "nodes": 29,
+        "mesh_nodes": 14,
+        "meshes": 14,
+        "materials": 3,
+        "animations": 0,
+        "world_bbox_min": [
+          -0.0742,
+          -0.0,
+          -0.0375
+        ],
+        "world_bbox_max": [
+          0.0742,
+          0.1602,
+          0.0375
+        ]
+      }
+    },
+    {
+      "id": "robotiq_2f85_v4",
+      "name": "robotiq_2f85_v4",
+      "category": "gripper",
+      "source_type": "mujoco_menagerie",
+      "source_repo": "https://github.com/google-deepmind/mujoco_menagerie",
+      "source_ref": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+      "path": "references/menagerie/robotiq_2f85_v4",
+      "primary_file": "references/menagerie/robotiq_2f85_v4/2f85.xml",
+      "xml_files": [
+        "2f85.xml",
+        "mjx_2f85.xml",
+        "scene.xml"
+      ],
+      "license": "BSD",
+      "license_file": "references/menagerie/robotiq_2f85_v4/LICENSE",
+      "distribution_allowed": true,
+      "files_count": 20,
+      "total_bytes": 20730583,
+      "lfs_pointer_files": [],
+      "sha256_primary": "8d4a4f840ff5f928d56e387a8325d1f34437b35f72b82792e4d46f8de879e133",
+      "status": "converted",
+      "converted_glb": "tools/cache/robotiq_2f85_v4/robotiq_2f85_v4.glb",
+      "glb_bytes": 2751296,
+      "part_count": 9,
+      "joint_count": 6,
+      "clip_count": 0,
+      "error": null,
+      "retry_command": "python3 tools/convert_mjcf.py '../references/menagerie/robotiq_2f85_v4/2f85.xml' 'tools/cache/robotiq_2f85_v4' --name robotiq_2f85_v4 --timeout 120",
+      "validate": {
+        "nodes": 25,
+        "mesh_nodes": 13,
+        "meshes": 13,
+        "materials": 2,
+        "animations": 0,
+        "world_bbox_min": [
+          -0.0773,
+          -0.003,
+          -0.0375
+        ],
+        "world_bbox_max": [
+          0.0773,
+          0.1592,
+          0.0375
+        ]
+      }
+    },
+    {
+      "id": "robotis_omy_3m",
+      "name": "robotis_omy_3m",
+      "category": "other_robot",
+      "source_type": "mujoco_menagerie",
+      "source_repo": "https://github.com/google-deepmind/mujoco_menagerie",
+      "source_ref": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+      "path": "references/menagerie/robotis_omy_3m",
+      "primary_file": "references/menagerie/robotis_omy_3m/omy_3m.xml",
+      "xml_files": [
+        "omy_3m.xml",
+        "scene.xml"
+      ],
+      "license": "Apache-2.0",
+      "license_file": "references/menagerie/robotis_omy_3m/LICENSE",
+      "distribution_allowed": true,
+      "files_count": 13,
+      "total_bytes": 18616237,
+      "lfs_pointer_files": [],
+      "sha256_primary": "63ae697fd249f3aca6b0428579b1df10735df505ebe36a6e6aba2c5313f11c7f",
+      "status": "converted",
+      "converted_glb": "tools/cache/robotis_omy_3m/robotis_omy_3m.glb",
+      "glb_bytes": 6614180,
+      "part_count": 7,
+      "joint_count": 6,
+      "clip_count": 0,
+      "error": null,
+      "retry_command": "python3 tools/convert_mjcf.py '../references/menagerie/robotis_omy_3m/omy_3m.xml' 'tools/cache/robotis_omy_3m' --name robotis_omy_3m --timeout 120",
+      "validate": {
+        "nodes": 15,
+        "mesh_nodes": 7,
+        "meshes": 7,
+        "materials": 1,
+        "animations": 0,
+        "world_bbox_min": [
+          -0.085,
+          -0.0,
+          -0.085
+        ],
+        "world_bbox_max": [
+          0.085,
+          0.792,
+          0.216
+        ]
+      }
+    },
+    {
+      "id": "robotis_op3",
+      "name": "robotis_op3",
+      "category": "humanoid",
+      "source_type": "mujoco_menagerie",
+      "source_repo": "https://github.com/google-deepmind/mujoco_menagerie",
+      "source_ref": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+      "path": "references/menagerie/robotis_op3",
+      "primary_file": "references/menagerie/robotis_op3/op3.xml",
+      "xml_files": [
+        "op3.xml",
+        "scene.xml"
+      ],
+      "license": "Apache-2.0",
+      "license_file": "references/menagerie/robotis_op3/LICENSE",
+      "distribution_allowed": true,
+      "files_count": 54,
+      "total_bytes": 48454239,
+      "lfs_pointer_files": [],
+      "sha256_primary": "1dde379c581c2ad312453799ed7d588d10f5030355f061d7cbd246d8242f89ab",
+      "status": "converted",
+      "converted_glb": "tools/cache/robotis_op3/robotis_op3.glb",
+      "glb_bytes": 16556756,
+      "part_count": 21,
+      "joint_count": 21,
+      "clip_count": 0,
+      "error": null,
+      "retry_command": "python3 tools/convert_mjcf.py '../references/menagerie/robotis_op3/op3.xml' 'tools/cache/robotis_op3' --name robotis_op3 --timeout 120",
+      "validate": {
+        "nodes": 43,
+        "mesh_nodes": 21,
+        "meshes": 21,
+        "materials": 1,
+        "animations": 0,
+        "world_bbox_min": [
+          -0.104,
+          0.0209,
+          -0.3254
+        ],
+        "world_bbox_max": [
+          0.0705,
+          0.5318,
+          0.3254
+        ]
+      }
+    },
+    {
+      "id": "robotstudio_so101",
+      "name": "robotstudio_so101",
+      "category": "other_robot",
+      "source_type": "mujoco_menagerie",
+      "source_repo": "https://github.com/google-deepmind/mujoco_menagerie",
+      "source_ref": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+      "path": "references/menagerie/robotstudio_so101",
+      "primary_file": "references/menagerie/robotstudio_so101/so101.xml",
+      "xml_files": [
+        "scene.xml",
+        "scene_box.xml",
+        "so101.xml"
+      ],
+      "license": "Apache-2.0",
+      "license_file": "references/menagerie/robotstudio_so101/LICENSE",
+      "distribution_allowed": true,
+      "files_count": 26,
+      "total_bytes": 19194361,
+      "lfs_pointer_files": [],
+      "sha256_primary": "982c02c027ec0c62d3459d0a6eb00dfb7dc13a451992e72ce99addc71f209805",
+      "status": "converted",
+      "converted_glb": "tools/cache/robotstudio_so101/robotstudio_so101.glb",
+      "glb_bytes": 6769776,
+      "part_count": 8,
+      "joint_count": 6,
+      "clip_count": 0,
+      "error": null,
+      "retry_command": "python3 tools/convert_mjcf.py '../references/menagerie/robotstudio_so101/so101.xml' 'tools/cache/robotstudio_so101' --name robotstudio_so101 --timeout 120",
+      "validate": {
+        "nodes": 27,
+        "mesh_nodes": 18,
+        "meshes": 18,
+        "materials": 13,
+        "animations": 0,
+        "world_bbox_min": [
+          -0.031,
+          -0.0024,
+          -0.0812
+        ],
+        "world_bbox_max": [
+          0.3986,
+          0.2657,
+          0.0555
+        ]
+      }
+    },
+    {
+      "id": "seeed_rebot_devarm",
+      "name": "seeed_rebot_devarm",
+      "category": "arm",
+      "source_type": "mujoco_menagerie",
+      "source_repo": "https://github.com/google-deepmind/mujoco_menagerie",
+      "source_ref": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+      "path": "references/menagerie/seeed_rebot_devarm",
+      "primary_file": "references/menagerie/seeed_rebot_devarm/seeed_rebot_devarm.xml",
+      "xml_files": [
+        "scene.xml",
+        "seeed_rebot_devarm.xml"
+      ],
+      "license": "MIT",
+      "license_file": "references/menagerie/seeed_rebot_devarm/LICENSE",
+      "distribution_allowed": true,
+      "files_count": 121,
+      "total_bytes": 15106160,
+      "lfs_pointer_files": [],
+      "sha256_primary": "5c132b0390d8eb81e6956bee4ccd97785af6fd067922e04dac259fd10ae18f17",
+      "status": "converted",
+      "converted_glb": "tools/cache/seeed_rebot_devarm/seeed_rebot_devarm.glb",
+      "glb_bytes": 4798532,
+      "part_count": 10,
+      "joint_count": 8,
+      "clip_count": 0,
+      "error": null,
+      "retry_command": "python3 tools/convert_mjcf.py '../references/menagerie/seeed_rebot_devarm/seeed_rebot_devarm.xml' 'tools/cache/seeed_rebot_devarm' --name seeed_rebot_devarm --timeout 120",
+      "validate": {
+        "nodes": 34,
+        "mesh_nodes": 23,
+        "meshes": 23,
+        "materials": 3,
+        "animations": 0,
+        "world_bbox_min": [
+          -0.2596,
+          -0.0,
+          -0.1
+        ],
+        "world_bbox_max": [
+          0.3017,
+          0.3208,
+          0.1
+        ]
+      }
+    },
+    {
+      "id": "shadow_dexee",
+      "name": "shadow_dexee",
+      "category": "non_robot",
+      "source_type": "mujoco_menagerie",
+      "source_repo": "https://github.com/google-deepmind/mujoco_menagerie",
+      "source_ref": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+      "path": "references/menagerie/shadow_dexee",
+      "primary_file": "references/menagerie/shadow_dexee/shadow_dexee.xml",
+      "xml_files": [
+        "scene.xml",
+        "shadow_dexee.xml"
+      ],
+      "license": "Apache-2.0",
+      "license_file": "references/menagerie/shadow_dexee/LICENSE",
+      "distribution_allowed": true,
+      "files_count": 31,
+      "total_bytes": 10890775,
+      "lfs_pointer_files": [],
+      "sha256_primary": "730f16e798de0459462a7cf5cea922125e03003e8df2c72f069c96ba009b00eb",
+      "status": "converted",
+      "converted_glb": "tools/cache/shadow_dexee/shadow_dexee.glb",
+      "glb_bytes": 3153776,
+      "part_count": 16,
+      "joint_count": 12,
+      "clip_count": 0,
+      "error": null,
+      "retry_command": "python3 tools/convert_mjcf.py '../references/menagerie/shadow_dexee/shadow_dexee.xml' 'tools/cache/shadow_dexee' --name shadow_dexee --timeout 120",
+      "validate": {
+        "nodes": 70,
+        "mesh_nodes": 50,
+        "meshes": 50,
+        "materials": 4,
+        "animations": 0,
+        "world_bbox_min": [
+          -0.0843,
+          -0.007,
+          -0.0915
+        ],
+        "world_bbox_max": [
+          0.0834,
+          0.335,
+          0.0787
+        ]
+      }
+    },
+    {
+      "id": "shadow_hand",
+      "name": "shadow_hand",
+      "category": "gripper",
+      "source_type": "mujoco_menagerie",
+      "source_repo": "https://github.com/google-deepmind/mujoco_menagerie",
+      "source_ref": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+      "path": "references/menagerie/shadow_hand",
+      "primary_file": "references/menagerie/shadow_hand/left_hand.xml",
+      "xml_files": [
+        "keyframes.xml",
+        "left_hand.xml",
+        "right_hand.xml",
+        "scene_left.xml",
+        "scene_right.xml"
+      ],
+      "license": "Apache-2.0",
+      "license_file": "references/menagerie/shadow_hand/LICENSE",
+      "distribution_allowed": true,
+      "files_count": 23,
+      "total_bytes": 4769978,
+      "lfs_pointer_files": [],
+      "sha256_primary": "f095444438615241361bcac3495f797cda81fdd30cab18dd3de905ef1ac28cf4",
+      "status": "converted",
+      "converted_glb": "tools/cache/shadow_hand/shadow_hand.glb",
+      "glb_bytes": 1254296,
+      "part_count": 23,
+      "joint_count": 24,
+      "clip_count": 0,
+      "error": null,
+      "retry_command": "python3 tools/convert_mjcf.py '../references/menagerie/shadow_hand/left_hand.xml' 'tools/cache/shadow_hand' --name shadow_hand --timeout 120",
+      "validate": {
+        "nodes": 50,
+        "mesh_nodes": 24,
+        "meshes": 24,
+        "materials": 3,
+        "animations": 0,
+        "world_bbox_min": [
+          0.0001,
+          -0.0676,
+          -0.1146
+        ],
+        "world_bbox_max": [
+          0.448,
+          0.0675,
+          0.0675
+        ]
+      }
+    },
+    {
+      "id": "sharpa_wave",
+      "name": "sharpa_wave",
+      "category": "other_robot",
+      "source_type": "mujoco_menagerie",
+      "source_repo": "https://github.com/google-deepmind/mujoco_menagerie",
+      "source_ref": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+      "path": "references/menagerie/sharpa_wave",
+      "primary_file": "references/menagerie/sharpa_wave/right_hand.xml",
+      "xml_files": [
+        "left_hand.xml",
+        "right_hand.xml",
+        "scene_left.xml",
+        "scene_right.xml"
+      ],
+      "license": "Apache-2.0",
+      "license_file": "references/menagerie/sharpa_wave/LICENSE",
+      "distribution_allowed": true,
+      "files_count": 121,
+      "total_bytes": 15809450,
+      "lfs_pointer_files": [],
+      "sha256_primary": "3b344f84c6a93485683610c7fa1a6226414d16458edde52a080369d810ff7a17",
+      "status": "converted",
+      "converted_glb": "tools/cache/sharpa_wave/sharpa_wave.glb",
+      "glb_bytes": 3371620,
+      "part_count": 23,
+      "joint_count": 22,
+      "clip_count": 0,
+      "error": null,
+      "retry_command": "python3 tools/convert_mjcf.py '../references/menagerie/sharpa_wave/right_hand.xml' 'tools/cache/sharpa_wave' --name sharpa_wave --timeout 120",
+      "validate": {
+        "nodes": 52,
+        "mesh_nodes": 28,
+        "meshes": 28,
+        "materials": 2,
+        "animations": 0,
+        "world_bbox_min": [
+          -0.0246,
+          -0.0049,
+          -0.0462
+        ],
+        "world_bbox_max": [
+          0.0341,
+          0.205,
+          0.1364
+        ]
+      }
+    },
+    {
+      "id": "skydio_x2",
+      "name": "skydio_x2",
+      "category": "drone",
+      "source_type": "mujoco_menagerie",
+      "source_repo": "https://github.com/google-deepmind/mujoco_menagerie",
+      "source_ref": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+      "path": "references/menagerie/skydio_x2",
+      "primary_file": "references/menagerie/skydio_x2/x2.xml",
+      "xml_files": [
+        "scene.xml",
+        "x2.xml"
+      ],
+      "license": "Apache-2.0",
+      "license_file": "references/menagerie/skydio_x2/LICENSE",
+      "distribution_allowed": true,
+      "files_count": 8,
+      "total_bytes": 2375487,
+      "lfs_pointer_files": [],
+      "sha256_primary": "b1cc5d68eb8ff154ab93a9958b58f69210865e1793eb96b30a32f46c68cc7e71",
+      "status": "converted",
+      "converted_glb": "tools/cache/skydio_x2/skydio_x2.glb",
+      "glb_bytes": 119760,
+      "part_count": 1,
+      "joint_count": 1,
+      "clip_count": 0,
+      "error": null,
+      "retry_command": "python3 tools/convert_mjcf.py '../references/menagerie/skydio_x2/x2.xml' 'tools/cache/skydio_x2' --name skydio_x2 --timeout 120",
+      "validate": {
+        "nodes": 3,
+        "mesh_nodes": 1,
+        "meshes": 1,
+        "materials": 1,
+        "animations": 0,
+        "world_bbox_min": [
+          -0.2758,
+          0.0948,
+          -0.3202
+        ],
+        "world_bbox_max": [
+          0.274,
+          0.3141,
+          0.3209
+        ]
+      }
+    },
+    {
+      "id": "stanford_tidybot",
+      "name": "stanford_tidybot",
+      "category": "other_robot",
+      "source_type": "mujoco_menagerie",
+      "source_repo": "https://github.com/google-deepmind/mujoco_menagerie",
+      "source_ref": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+      "path": "references/menagerie/stanford_tidybot",
+      "primary_file": "references/menagerie/stanford_tidybot/tidybot.xml",
+      "xml_files": [
+        "base.xml",
+        "scene.xml",
+        "scene_base.xml",
+        "tidybot.xml"
+      ],
+      "license": "MIT",
+      "license_file": "references/menagerie/stanford_tidybot/LICENSE",
+      "distribution_allowed": true,
+      "files_count": 30,
+      "total_bytes": 11196988,
+      "lfs_pointer_files": [],
+      "sha256_primary": "cf50d7ad343629475b9cd420a1e98fd68417ebf843956960906bf7e179d6b95e",
+      "status": "converted",
+      "converted_glb": "tools/cache/stanford_tidybot/stanford_tidybot.glb",
+      "glb_bytes": 78116,
+      "part_count": 1,
+      "joint_count": 3,
+      "clip_count": 0,
+      "error": null,
+      "retry_command": "python3 tools/convert_mjcf.py '../references/menagerie/stanford_tidybot/tidybot.xml' 'tools/cache/stanford_tidybot' --name stanford_tidybot --timeout 120",
+      "validate": {
+        "nodes": 7,
+        "mesh_nodes": 5,
+        "meshes": 5,
+        "materials": 3,
+        "animations": 0,
+        "world_bbox_min": [
+          -0.2407,
+          0.0266,
+          -0.2407
+        ],
+        "world_bbox_max": [
+          0.2407,
+          0.335,
+          0.2407
+        ]
+      }
+    },
+    {
+      "id": "tetheria_aero_hand_open",
+      "name": "tetheria_aero_hand_open",
+      "category": "gripper",
+      "source_type": "mujoco_menagerie",
+      "source_repo": "https://github.com/google-deepmind/mujoco_menagerie",
+      "source_ref": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+      "path": "references/menagerie/tetheria_aero_hand_open",
+      "primary_file": "references/menagerie/tetheria_aero_hand_open/right_hand.xml",
+      "xml_files": [
+        "left_hand.xml",
+        "right_hand.xml",
+        "scene_right.xml"
+      ],
+      "license": "Apache-2.0",
+      "license_file": "references/menagerie/tetheria_aero_hand_open/LICENSE",
+      "distribution_allowed": true,
+      "files_count": 64,
+      "total_bytes": 9096858,
+      "lfs_pointer_files": [],
+      "sha256_primary": "139a72c991cd0d8b32b6544af8d220af2d5b8fb71c70042bd7eed98cbbc362b7",
+      "status": "converted",
+      "converted_glb": "tools/cache/tetheria_aero_hand_open/tetheria_aero_hand_open.glb",
+      "glb_bytes": 1542948,
+      "part_count": 22,
+      "joint_count": 16,
+      "clip_count": 0,
+      "error": null,
+      "retry_command": "python3 tools/convert_mjcf.py '../references/menagerie/tetheria_aero_hand_open/right_hand.xml' 'tools/cache/tetheria_aero_hand_open' --name tetheria_aero_hand_open --timeout 120",
+      "validate": {
+        "nodes": 50,
+        "mesh_nodes": 27,
+        "meshes": 27,
+        "materials": 1,
+        "animations": 0,
+        "world_bbox_min": [
+          -0.0223,
+          -0.1117,
+          -0.1311
+        ],
+        "world_bbox_max": [
+          0.229,
+          0.0072,
+          0.064
+        ]
+      }
+    },
+    {
+      "id": "toddlerbot_2xc",
+      "name": "toddlerbot_2xc",
+      "category": "other_robot",
+      "source_type": "mujoco_menagerie",
+      "source_repo": "https://github.com/google-deepmind/mujoco_menagerie",
+      "source_ref": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+      "path": "references/menagerie/toddlerbot_2xc",
+      "primary_file": "references/menagerie/toddlerbot_2xc/toddlerbot_2xc_pos.xml",
+      "xml_files": [
+        "scene.xml",
+        "scene_mjx.xml",
+        "scene_pos.xml",
+        "toddlerbot_2xc.xml",
+        "toddlerbot_2xc_mjx.xml",
+        "toddlerbot_2xc_pos.xml"
+      ],
+      "license": "MIT",
+      "license_file": "references/menagerie/toddlerbot_2xc/LICENSE",
+      "distribution_allowed": true,
+      "files_count": 57,
+      "total_bytes": 68082900,
+      "lfs_pointer_files": [],
+      "sha256_primary": "cd20d7dd773bc407c82f7c9d64069c4e97ee529f0a02bc2122a856a198e23e3d",
+      "status": "converted",
+      "converted_glb": "tools/cache/toddlerbot_2xc/toddlerbot_2xc.glb",
+      "glb_bytes": 23869220,
+      "part_count": 45,
+      "joint_count": 45,
+      "clip_count": 0,
+      "error": null,
+      "retry_command": "python3 tools/convert_mjcf.py '../references/menagerie/toddlerbot_2xc/toddlerbot_2xc_pos.xml' 'tools/cache/toddlerbot_2xc' --name toddlerbot_2xc --timeout 120",
+      "validate": {
+        "nodes": 91,
+        "mesh_nodes": 45,
+        "meshes": 45,
+        "materials": 28,
+        "animations": 0,
+        "world_bbox_min": [
+          -0.1155,
+          -0.0,
+          -0.131
+        ],
+        "world_bbox_max": [
+          0.0548,
+          0.5375,
+          0.131
+        ]
+      }
+    },
+    {
+      "id": "toddlerbot_2xm",
+      "name": "toddlerbot_2xm",
+      "category": "other_robot",
+      "source_type": "mujoco_menagerie",
+      "source_repo": "https://github.com/google-deepmind/mujoco_menagerie",
+      "source_ref": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+      "path": "references/menagerie/toddlerbot_2xm",
+      "primary_file": "references/menagerie/toddlerbot_2xm/toddlerbot_2xm_pos.xml",
+      "xml_files": [
+        "scene.xml",
+        "scene_mjx.xml",
+        "scene_pos.xml",
+        "toddlerbot_2xm.xml",
+        "toddlerbot_2xm_mjx.xml",
+        "toddlerbot_2xm_pos.xml"
+      ],
+      "license": "MIT",
+      "license_file": "references/menagerie/toddlerbot_2xm/LICENSE",
+      "distribution_allowed": true,
+      "files_count": 57,
+      "total_bytes": 68108611,
+      "lfs_pointer_files": [],
+      "sha256_primary": "197701ca3733bcde0111453fb941ded3ad38f4e299e0f854c6bfbfb34d6e6999",
+      "status": "converted",
+      "converted_glb": "tools/cache/toddlerbot_2xm/toddlerbot_2xm.glb",
+      "glb_bytes": 23948464,
+      "part_count": 45,
+      "joint_count": 45,
+      "clip_count": 0,
+      "error": null,
+      "retry_command": "python3 tools/convert_mjcf.py '../references/menagerie/toddlerbot_2xm/toddlerbot_2xm_pos.xml' 'tools/cache/toddlerbot_2xm' --name toddlerbot_2xm --timeout 120",
+      "validate": {
+        "nodes": 91,
+        "mesh_nodes": 45,
+        "meshes": 45,
+        "materials": 28,
+        "animations": 0,
+        "world_bbox_min": [
+          -0.1155,
+          -0.0,
+          -0.131
+        ],
+        "world_bbox_max": [
+          0.055,
+          0.5375,
+          0.131
+        ]
+      }
+    },
+    {
+      "id": "trossen_vx300s",
+      "name": "trossen_vx300s",
+      "category": "other_robot",
+      "source_type": "mujoco_menagerie",
+      "source_repo": "https://github.com/google-deepmind/mujoco_menagerie",
+      "source_ref": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+      "path": "references/menagerie/trossen_vx300s",
+      "primary_file": "references/menagerie/trossen_vx300s/vx300s.xml",
+      "xml_files": [
+        "scene.xml",
+        "vx300s.xml"
+      ],
+      "license": "BSD-3-Clause",
+      "license_file": "references/menagerie/trossen_vx300s/LICENSE",
+      "distribution_allowed": true,
+      "files_count": 17,
+      "total_bytes": 2756167,
+      "lfs_pointer_files": [],
+      "sha256_primary": "675a04490b6d540ec8335aacf245edaecdba9ae793e9a734f1c96461d5bb770e",
+      "status": "converted",
+      "converted_glb": "tools/cache/trossen_vx300s/trossen_vx300s.glb",
+      "glb_bytes": 525276,
+      "part_count": 10,
+      "joint_count": 8,
+      "clip_count": 0,
+      "error": null,
+      "retry_command": "python3 tools/convert_mjcf.py '../references/menagerie/trossen_vx300s/vx300s.xml' 'tools/cache/trossen_vx300s' --name trossen_vx300s --timeout 120",
+      "validate": {
+        "nodes": 22,
+        "mesh_nodes": 11,
+        "meshes": 11,
+        "materials": 1,
+        "animations": 0,
+        "world_bbox_min": [
+          -0.1975,
+          -0.0,
+          -0.102
+        ],
+        "world_bbox_max": [
+          0.5658,
+          0.4623,
+          0.102
+        ]
+      }
+    },
+    {
+      "id": "trossen_wx250s",
+      "name": "trossen_wx250s",
+      "category": "other_robot",
+      "source_type": "mujoco_menagerie",
+      "source_repo": "https://github.com/google-deepmind/mujoco_menagerie",
+      "source_ref": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+      "path": "references/menagerie/trossen_wx250s",
+      "primary_file": "references/menagerie/trossen_wx250s/wx250s.xml",
+      "xml_files": [
+        "scene.xml",
+        "wx250s.xml"
+      ],
+      "license": "BSD-3-Clause",
+      "license_file": "references/menagerie/trossen_wx250s/LICENSE",
+      "distribution_allowed": true,
+      "files_count": 18,
+      "total_bytes": 1802854,
+      "lfs_pointer_files": [],
+      "sha256_primary": "a367c9c8b44e9ad8040a03295ba1a5556ed2a02fe3a5759103d720aa2ed63690",
+      "status": "converted",
+      "converted_glb": "tools/cache/trossen_wx250s/trossen_wx250s.glb",
+      "glb_bytes": 203452,
+      "part_count": 9,
+      "joint_count": 8,
+      "clip_count": 0,
+      "error": null,
+      "retry_command": "python3 tools/convert_mjcf.py '../references/menagerie/trossen_wx250s/wx250s.xml' 'tools/cache/trossen_wx250s' --name trossen_wx250s --timeout 120",
+      "validate": {
+        "nodes": 20,
+        "mesh_nodes": 10,
+        "meshes": 10,
+        "materials": 1,
+        "animations": 0,
+        "world_bbox_min": [
+          -0.157,
+          -0.0,
+          -0.0765
+        ],
+        "world_bbox_max": [
+          0.4739,
+          0.3959,
+          0.0765
+        ]
+      }
+    },
+    {
+      "id": "trossen_wxai",
+      "name": "trossen_wxai",
+      "category": "other_robot",
+      "source_type": "mujoco_menagerie",
+      "source_repo": "https://github.com/google-deepmind/mujoco_menagerie",
+      "source_ref": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+      "path": "references/menagerie/trossen_wxai",
+      "primary_file": "references/menagerie/trossen_wxai/wxai_follower_biarm.xml",
+      "xml_files": [
+        "scene.xml",
+        "wxai_follower.xml",
+        "wxai_follower_biarm.xml"
+      ],
+      "license": "BSD-3-Clause",
+      "license_file": "references/menagerie/trossen_wxai/LICENSE",
+      "distribution_allowed": true,
+      "files_count": 93,
+      "total_bytes": 8734991,
+      "lfs_pointer_files": [],
+      "sha256_primary": "eccd79e3fdd18736028ffa7b8e61f4a64ce716b8ffd1778019f0cc39ecbae48d",
+      "status": "converted",
+      "converted_glb": "tools/cache/trossen_wxai/trossen_wxai.glb",
+      "glb_bytes": 780412,
+      "part_count": 13,
+      "joint_count": 8,
+      "clip_count": 0,
+      "error": null,
+      "retry_command": "python3 tools/convert_mjcf.py '../references/menagerie/trossen_wxai/wxai_follower_biarm.xml' 'tools/cache/trossen_wxai' --name trossen_wxai --timeout 120",
+      "validate": {
+        "nodes": 27,
+        "mesh_nodes": 13,
+        "meshes": 13,
+        "materials": 1,
+        "animations": 0,
+        "world_bbox_min": [
+          -0.2727,
+          -0.0,
+          -0.0903
+        ],
+        "world_bbox_max": [
+          0.2538,
+          0.2658,
+          0.0903
+        ]
+      }
+    },
+    {
+      "id": "trs_so_arm100",
+      "name": "trs_so_arm100",
+      "category": "arm",
+      "source_type": "mujoco_menagerie",
+      "source_repo": "https://github.com/google-deepmind/mujoco_menagerie",
+      "source_ref": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+      "path": "references/menagerie/trs_so_arm100",
+      "primary_file": "references/menagerie/trs_so_arm100/so_arm100.xml",
+      "xml_files": [
+        "scene.xml",
+        "so_arm100.xml"
+      ],
+      "license": "Apache-2.0",
+      "license_file": "references/menagerie/trs_so_arm100/LICENSE",
+      "distribution_allowed": true,
+      "files_count": 24,
+      "total_bytes": 3908667,
+      "lfs_pointer_files": [],
+      "sha256_primary": "1901fe7e86d2458e2011390bf52014c1f6f4fcea79abef1788b3108ea9781955",
+      "status": "converted",
+      "converted_glb": "tools/cache/trs_so_arm100/trs_so_arm100.glb",
+      "glb_bytes": 1090724,
+      "part_count": 7,
+      "joint_count": 6,
+      "clip_count": 0,
+      "error": null,
+      "retry_command": "python3 tools/convert_mjcf.py '../references/menagerie/trs_so_arm100/so_arm100.xml' 'tools/cache/trs_so_arm100' --name trs_so_arm100 --timeout 120",
+      "validate": {
+        "nodes": 21,
+        "mesh_nodes": 13,
+        "meshes": 13,
+        "materials": 2,
+        "animations": 0,
+        "world_bbox_min": [
+          -0.0555,
+          -0.0,
+          -0.0249
+        ],
+        "world_bbox_max": [
+          0.0555,
+          0.131,
+          0.4898
+        ]
+      }
+    },
+    {
+      "id": "ufactory_lite6",
+      "name": "ufactory_lite6",
+      "category": "other_robot",
+      "source_type": "mujoco_menagerie",
+      "source_repo": "https://github.com/google-deepmind/mujoco_menagerie",
+      "source_ref": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+      "path": "references/menagerie/ufactory_lite6",
+      "primary_file": "references/menagerie/ufactory_lite6/lite6_gripper_wide.xml",
+      "xml_files": [
+        "lite6.xml",
+        "lite6_gripper_narrow.xml",
+        "lite6_gripper_wide.xml",
+        "scene.xml"
+      ],
+      "license": "BSD-3-Clause",
+      "license_file": "references/menagerie/ufactory_lite6/LICENSE",
+      "distribution_allowed": true,
+      "files_count": 38,
+      "total_bytes": 6936959,
+      "lfs_pointer_files": [],
+      "sha256_primary": "3ef9fb392e504949797b6d77557148b32623098ee7206e05273fdd4b2199f2ff",
+      "status": "converted",
+      "converted_glb": "tools/cache/ufactory_lite6/ufactory_lite6.glb",
+      "glb_bytes": 923644,
+      "part_count": 7,
+      "joint_count": 6,
+      "clip_count": 0,
+      "error": null,
+      "retry_command": "python3 tools/convert_mjcf.py '../references/menagerie/ufactory_lite6/lite6_gripper_wide.xml' 'tools/cache/ufactory_lite6' --name ufactory_lite6 --timeout 120",
+      "validate": {
+        "nodes": 15,
+        "mesh_nodes": 7,
+        "meshes": 7,
+        "materials": 2,
+        "animations": 0,
+        "world_bbox_min": [
+          -0.0816,
+          -0.0,
+          -0.1376
+        ],
+        "world_bbox_max": [
+          0.1283,
+          0.4837,
+          0.065
+        ]
+      }
+    },
+    {
+      "id": "ufactory_xarm7",
+      "name": "ufactory_xarm7",
+      "category": "arm",
+      "source_type": "mujoco_menagerie",
+      "source_repo": "https://github.com/google-deepmind/mujoco_menagerie",
+      "source_ref": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+      "path": "references/menagerie/ufactory_xarm7",
+      "primary_file": "references/menagerie/ufactory_xarm7/xarm7.xml",
+      "xml_files": [
+        "hand.xml",
+        "scene.xml",
+        "xarm7.xml",
+        "xarm7_nohand.xml"
+      ],
+      "license": "BSD-3-Clause",
+      "license_file": "references/menagerie/ufactory_xarm7/LICENSE",
+      "distribution_allowed": true,
+      "files_count": 24,
+      "total_bytes": 6260600,
+      "lfs_pointer_files": [],
+      "sha256_primary": "ac6b369e0b9c5abdaca55d2c6c048102f2e1133bf550b059a8622afa4b9da433",
+      "status": "converted",
+      "converted_glb": "tools/cache/ufactory_xarm7/ufactory_xarm7.glb",
+      "glb_bytes": 178096,
+      "part_count": 2,
+      "joint_count": 13,
+      "clip_count": 0,
+      "error": null,
+      "retry_command": "python3 tools/convert_mjcf.py '../references/menagerie/ufactory_xarm7/xarm7.xml' 'tools/cache/ufactory_xarm7' --name ufactory_xarm7 --timeout 120",
+      "validate": {
+        "nodes": 18,
+        "mesh_nodes": 2,
+        "meshes": 2,
+        "materials": 1,
+        "animations": 0,
+        "world_bbox_min": [
+          0.19,
+          0.0784,
+          -0.0764
+        ],
+        "world_bbox_max": [
+          0.222,
+          0.1453,
+          0.0764
+        ]
+      }
+    },
+    {
+      "id": "umi_gripper",
+      "name": "umi_gripper",
+      "category": "gripper",
+      "source_type": "mujoco_menagerie",
+      "source_repo": "https://github.com/google-deepmind/mujoco_menagerie",
+      "source_ref": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+      "path": "references/menagerie/umi_gripper",
+      "primary_file": "references/menagerie/umi_gripper/umi_gripper.xml",
+      "xml_files": [
+        "scene.xml",
+        "umi_gripper.xml"
+      ],
+      "license": "MIT",
+      "license_file": "references/menagerie/umi_gripper/LICENSE",
+      "distribution_allowed": true,
+      "files_count": 14,
+      "total_bytes": 2249144,
+      "lfs_pointer_files": [],
+      "sha256_primary": "12b6bbd5e94758164141d54417cad9cde6acdc073311c7c9657dca1ae3fde6ec",
+      "status": "converted",
+      "converted_glb": "tools/cache/umi_gripper/umi_gripper.glb",
+      "glb_bytes": 481732,
+      "part_count": 3,
+      "joint_count": 8,
+      "clip_count": 0,
+      "error": null,
+      "retry_command": "python3 tools/convert_mjcf.py '../references/menagerie/umi_gripper/umi_gripper.xml' 'tools/cache/umi_gripper' --name umi_gripper --timeout 120",
+      "validate": {
+        "nodes": 10,
+        "mesh_nodes": 6,
+        "meshes": 6,
+        "materials": 3,
+        "animations": 0,
+        "world_bbox_min": [
+          -0.0868,
+          0.0015,
+          -0.2013
+        ],
+        "world_bbox_max": [
+          0.0868,
+          0.2144,
+          0.0271
+        ]
+      }
+    },
+    {
+      "id": "unitree_a1",
+      "name": "unitree_a1",
+      "category": "quadruped",
+      "source_type": "mujoco_menagerie",
+      "source_repo": "https://github.com/google-deepmind/mujoco_menagerie",
+      "source_ref": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+      "path": "references/menagerie/unitree_a1",
+      "primary_file": "references/menagerie/unitree_a1/a1.xml",
+      "xml_files": [
+        "a1.xml",
+        "scene.xml"
+      ],
+      "license": "BSD-3-Clause",
+      "license_file": "references/menagerie/unitree_a1/LICENSE",
+      "distribution_allowed": true,
+      "files_count": 12,
+      "total_bytes": 21380351,
+      "lfs_pointer_files": [],
+      "sha256_primary": "cd8468fdd5e77bf7393f74c4bf399606a0c52a82dc2cf08d2dcfa163c5da607b",
+      "status": "converted",
+      "converted_glb": "tools/cache/unitree_a1/unitree_a1.glb",
+      "glb_bytes": 13804024,
+      "part_count": 13,
+      "joint_count": 13,
+      "clip_count": 0,
+      "error": null,
+      "retry_command": "python3 tools/convert_mjcf.py '../references/menagerie/unitree_a1/a1.xml' 'tools/cache/unitree_a1' --name unitree_a1 --timeout 120",
+      "validate": {
+        "nodes": 27,
+        "mesh_nodes": 13,
+        "meshes": 13,
+        "materials": 2,
+        "animations": 0,
+        "world_bbox_min": [
+          -0.229,
+          0.01,
+          -0.152
+        ],
+        "world_bbox_max": [
+          0.2807,
+          0.4885,
+          0.152
+        ]
+      }
+    },
+    {
+      "id": "unitree_g1",
+      "name": "unitree_g1",
+      "category": "humanoid",
+      "source_type": "mujoco_menagerie",
+      "source_repo": "https://github.com/google-deepmind/mujoco_menagerie",
+      "source_ref": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+      "path": "references/menagerie/unitree_g1",
+      "primary_file": "references/menagerie/unitree_g1/g1.xml",
+      "xml_files": [
+        "g1.xml",
+        "g1_mjlab.xml",
+        "g1_mjx.xml",
+        "g1_with_hands.xml",
+        "scene.xml",
+        "scene_mjx.xml",
+        "scene_with_hands.xml"
+      ],
+      "license": "BSD-3-Clause",
+      "license_file": "references/menagerie/unitree_g1/LICENSE",
+      "distribution_allowed": true,
+      "files_count": 64,
+      "total_bytes": 39655026,
+      "lfs_pointer_files": [],
+      "sha256_primary": "106adfe8ad759da081d4eaef3a34fc28d6c4c99f3c7f4a385decbac402a51489",
+      "status": "converted",
+      "converted_glb": "tools/cache/unitree_g1/unitree_g1.glb",
+      "glb_bytes": 7115580,
+      "part_count": 30,
+      "joint_count": 30,
+      "clip_count": 0,
+      "error": null,
+      "retry_command": "python3 tools/convert_mjcf.py '../references/menagerie/unitree_g1/g1.xml' 'tools/cache/unitree_g1' --name unitree_g1 --timeout 120",
+      "validate": {
+        "nodes": 66,
+        "mesh_nodes": 35,
+        "meshes": 35,
+        "materials": 2,
+        "animations": 0,
+        "world_bbox_min": [
+          -0.0791,
+          0.0007,
+          -0.1857
+        ],
+        "world_bbox_max": [
+          0.3731,
+          1.3236,
+          0.1857
+        ]
+      }
+    },
+    {
+      "id": "unitree_go1",
+      "name": "unitree_go1",
+      "category": "quadruped",
+      "source_type": "mujoco_menagerie",
+      "source_repo": "https://github.com/google-deepmind/mujoco_menagerie",
+      "source_ref": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+      "path": "references/menagerie/unitree_go1",
+      "primary_file": "references/menagerie/unitree_go1/go1.xml",
+      "xml_files": [
+        "go1.xml",
+        "scene.xml"
+      ],
+      "license": "BSD-3-Clause",
+      "license_file": "references/menagerie/unitree_go1/LICENSE",
+      "distribution_allowed": true,
+      "files_count": 11,
+      "total_bytes": 12054828,
+      "lfs_pointer_files": [],
+      "sha256_primary": "89c844ffde0fefba64924b852992e060555f42ad2461016e3cb7c47859d3134e",
+      "status": "converted",
+      "converted_glb": "tools/cache/unitree_go1/unitree_go1.glb",
+      "glb_bytes": 6303136,
+      "part_count": 13,
+      "joint_count": 13,
+      "clip_count": 0,
+      "error": null,
+      "retry_command": "python3 tools/convert_mjcf.py '../references/menagerie/unitree_go1/go1.xml' 'tools/cache/unitree_go1' --name unitree_go1 --timeout 120",
+      "validate": {
+        "nodes": 27,
+        "mesh_nodes": 13,
+        "meshes": 13,
+        "materials": 1,
+        "animations": 0,
+        "world_bbox_min": [
+          -0.2363,
+          -0.0033,
+          -0.147
+        ],
+        "world_bbox_max": [
+          0.2993,
+          0.5178,
+          0.147
+        ]
+      }
+    },
+    {
+      "id": "unitree_go2",
+      "name": "unitree_go2",
+      "category": "quadruped",
+      "source_type": "mujoco_menagerie",
+      "source_repo": "https://github.com/google-deepmind/mujoco_menagerie",
+      "source_ref": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+      "path": "references/menagerie/unitree_go2",
+      "primary_file": "references/menagerie/unitree_go2/go2.xml",
+      "xml_files": [
+        "go2.xml",
+        "go2_mjx.xml",
+        "scene.xml",
+        "scene_mjx.xml"
+      ],
+      "license": "BSD-3-Clause",
+      "license_file": "references/menagerie/unitree_go2/LICENSE",
+      "distribution_allowed": true,
+      "files_count": 25,
+      "total_bytes": 30877798,
+      "lfs_pointer_files": [],
+      "sha256_primary": "50adb09a4365293e2acdaf2010ae35a82b0f09fea18ae51806fef91e310ed04a",
+      "status": "converted",
+      "converted_glb": "tools/cache/unitree_go2/unitree_go2.glb",
+      "glb_bytes": 12009728,
+      "part_count": 13,
+      "joint_count": 13,
+      "clip_count": 0,
+      "error": null,
+      "retry_command": "python3 tools/convert_mjcf.py '../references/menagerie/unitree_go2/go2.xml' 'tools/cache/unitree_go2' --name unitree_go2 --timeout 120",
+      "validate": {
+        "nodes": 47,
+        "mesh_nodes": 33,
+        "meshes": 33,
+        "materials": 4,
+        "animations": 0,
+        "world_bbox_min": [
+          -0.2419,
+          -0.0039,
+          -0.162
+        ],
+        "world_bbox_max": [
+          0.332,
+          0.5338,
+          0.162
+        ]
+      }
+    },
+    {
+      "id": "unitree_h1",
+      "name": "unitree_h1",
+      "category": "humanoid",
+      "source_type": "mujoco_menagerie",
+      "source_repo": "https://github.com/google-deepmind/mujoco_menagerie",
+      "source_ref": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+      "path": "references/menagerie/unitree_h1",
+      "primary_file": "references/menagerie/unitree_h1/h1.xml",
+      "xml_files": [
+        "h1.xml",
+        "scene.xml"
+      ],
+      "license": "BSD-3-Clause",
+      "license_file": "references/menagerie/unitree_h1/LICENSE",
+      "distribution_allowed": true,
+      "files_count": 27,
+      "total_bytes": 17045005,
+      "lfs_pointer_files": [],
+      "sha256_primary": "2a39649d2f9a9016d9bab321dd003979f5a1ca52f341490d35fbffd6d53d05a8",
+      "status": "converted",
+      "converted_glb": "tools/cache/unitree_h1/unitree_h1.glb",
+      "glb_bytes": 5171120,
+      "part_count": 20,
+      "joint_count": 20,
+      "clip_count": 0,
+      "error": null,
+      "retry_command": "python3 tools/convert_mjcf.py '../references/menagerie/unitree_h1/h1.xml' 'tools/cache/unitree_h1' --name unitree_h1 --timeout 120",
+      "validate": {
+        "nodes": 42,
+        "mesh_nodes": 21,
+        "meshes": 21,
+        "materials": 2,
+        "animations": 0,
+        "world_bbox_min": [
+          -0.1025,
+          0.0158,
+          -0.2779
+        ],
+        "world_bbox_max": [
+          0.3345,
+          1.814,
+          0.2779
+        ]
+      }
+    },
+    {
+      "id": "unitree_z1",
+      "name": "unitree_z1",
+      "category": "arm",
+      "source_type": "mujoco_menagerie",
+      "source_repo": "https://github.com/google-deepmind/mujoco_menagerie",
+      "source_ref": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+      "path": "references/menagerie/unitree_z1",
+      "primary_file": "references/menagerie/unitree_z1/z1_gripper.xml",
+      "xml_files": [
+        "scene.xml",
+        "z1.xml",
+        "z1_gripper.xml"
+      ],
+      "license": "BSD-3-Clause",
+      "license_file": "references/menagerie/unitree_z1/LICENSE",
+      "distribution_allowed": true,
+      "files_count": 27,
+      "total_bytes": 13549149,
+      "lfs_pointer_files": [],
+      "sha256_primary": "b7cf72ca30b53808f70f96e1a01758cbde4912d4541abba7d24ce63b63e8e86d",
+      "status": "converted",
+      "converted_glb": "tools/cache/unitree_z1/unitree_z1.glb",
+      "glb_bytes": 3208804,
+      "part_count": 7,
+      "joint_count": 6,
+      "clip_count": 0,
+      "error": null,
+      "retry_command": "python3 tools/convert_mjcf.py '../references/menagerie/unitree_z1/z1_gripper.xml' 'tools/cache/unitree_z1' --name unitree_z1 --timeout 120",
+      "validate": {
+        "nodes": 15,
+        "mesh_nodes": 7,
+        "meshes": 7,
+        "materials": 1,
+        "animations": 0,
+        "world_bbox_min": [
+          -0.3825,
+          -0.0,
+          -0.066
+        ],
+        "world_bbox_max": [
+          0.0532,
+          0.198,
+          0.066
+        ]
+      }
+    },
+    {
+      "id": "universal_robots_ur10e",
+      "name": "universal_robots_ur10e",
+      "category": "other_robot",
+      "source_type": "mujoco_menagerie",
+      "source_repo": "https://github.com/google-deepmind/mujoco_menagerie",
+      "source_ref": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+      "path": "references/menagerie/universal_robots_ur10e",
+      "primary_file": "references/menagerie/universal_robots_ur10e/ur10e.xml",
+      "xml_files": [
+        "scene.xml",
+        "ur10e.xml"
+      ],
+      "license": "BSD-3-Clause",
+      "license_file": "references/menagerie/universal_robots_ur10e/LICENSE",
+      "distribution_allowed": true,
+      "files_count": 26,
+      "total_bytes": 35303687,
+      "lfs_pointer_files": [],
+      "sha256_primary": "50775329294a1ad999c663600ac57979bc23ee64f3f09e541ea3298341625658",
+      "status": "converted",
+      "converted_glb": "tools/cache/universal_robots_ur10e/universal_robots_ur10e.glb",
+      "glb_bytes": 10036340,
+      "part_count": 7,
+      "joint_count": 6,
+      "clip_count": 0,
+      "error": null,
+      "retry_command": "python3 tools/convert_mjcf.py '../references/menagerie/universal_robots_ur10e/ur10e.xml' 'tools/cache/universal_robots_ur10e' --name universal_robots_ur10e --timeout 120",
+      "validate": {
+        "nodes": 28,
+        "mesh_nodes": 20,
+        "meshes": 20,
+        "materials": 4,
+        "animations": 0,
+        "world_bbox_min": [
+          -1.231,
+          -0.0,
+          -0.0949
+        ],
+        "world_bbox_max": [
+          0.095,
+          0.2749,
+          0.2908
+        ]
+      }
+    },
+    {
+      "id": "universal_robots_ur5e",
+      "name": "universal_robots_ur5e",
+      "category": "other_robot",
+      "source_type": "mujoco_menagerie",
+      "source_repo": "https://github.com/google-deepmind/mujoco_menagerie",
+      "source_ref": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+      "path": "references/menagerie/universal_robots_ur5e",
+      "primary_file": "references/menagerie/universal_robots_ur5e/ur5e.xml",
+      "xml_files": [
+        "scene.xml",
+        "ur5e.xml"
+      ],
+      "license": "BSD-3-Clause",
+      "license_file": "references/menagerie/universal_robots_ur5e/LICENSE",
+      "distribution_allowed": true,
+      "files_count": 26,
+      "total_bytes": 32950775,
+      "lfs_pointer_files": [],
+      "sha256_primary": "2311486b7d013caa5db76d0abe46b5b235642c7baf3b91fbb7dbd93048774fa5",
+      "status": "converted",
+      "converted_glb": "tools/cache/universal_robots_ur5e/universal_robots_ur5e.glb",
+      "glb_bytes": 9355788,
+      "part_count": 7,
+      "joint_count": 6,
+      "clip_count": 0,
+      "error": null,
+      "retry_command": "python3 tools/convert_mjcf.py '../references/menagerie/universal_robots_ur5e/ur5e.xml' 'tools/cache/universal_robots_ur5e' --name universal_robots_ur5e --timeout 120",
+      "validate": {
+        "nodes": 28,
+        "mesh_nodes": 20,
+        "meshes": 20,
+        "materials": 4,
+        "animations": 0,
+        "world_bbox_min": [
+          -0.8563,
+          -0.0,
+          -0.0755
+        ],
+        "world_bbox_max": [
+          0.0755,
+          0.2345,
+          0.2329
+        ]
+      }
+    },
+    {
+      "id": "wonik_allegro",
+      "name": "wonik_allegro",
+      "category": "other_robot",
+      "source_type": "mujoco_menagerie",
+      "source_repo": "https://github.com/google-deepmind/mujoco_menagerie",
+      "source_ref": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+      "path": "references/menagerie/wonik_allegro",
+      "primary_file": "references/menagerie/wonik_allegro/right_hand.xml",
+      "xml_files": [
+        "left_hand.xml",
+        "right_hand.xml",
+        "scene_left.xml",
+        "scene_right.xml"
+      ],
+      "license": "BSD",
+      "license_file": "references/menagerie/wonik_allegro/LICENSE",
+      "distribution_allowed": true,
+      "files_count": 22,
+      "total_bytes": 2560749,
+      "lfs_pointer_files": [],
+      "sha256_primary": "cec3efe34be49c8220c23afdae0cfacbce10164a5bc7c34075b6668ee0a862a6",
+      "status": "converted",
+      "converted_glb": "tools/cache/wonik_allegro/wonik_allegro.glb",
+      "glb_bytes": 546072,
+      "part_count": 21,
+      "joint_count": 16,
+      "clip_count": 0,
+      "error": null,
+      "retry_command": "python3 tools/convert_mjcf.py '../references/menagerie/wonik_allegro/right_hand.xml' 'tools/cache/wonik_allegro' --name wonik_allegro --timeout 120",
+      "validate": {
+        "nodes": 43,
+        "mesh_nodes": 21,
+        "meshes": 21,
+        "materials": 2,
+        "animations": 0,
+        "world_bbox_min": [
+          -0.0991,
+          -0.0295,
+          -0.1807
+        ],
+        "world_bbox_max": [
+          0.1482,
+          0.012,
+          0.0683
+        ]
+      }
+    },
+    {
+      "id": "nasa_perseverance",
+      "name": "NASA Perseverance Mars Rover",
+      "category": "aerospace_exhibit",
+      "source_type": "nasa_3d_resources",
+      "source_repo": "https://science.nasa.gov/3d-resources/mars-2020-perseverance-rover/",
+      "source_ref": "local snapshot",
+      "path": "references/nasa",
+      "primary_file": "references/nasa/perseverance.glb",
+      "license": "NASA Media Usage Guidelines (credit NASA/JPL-Caltech; no endorsement)",
+      "license_file": null,
+      "distribution_allowed": "conditional",
+      "files_count": 2,
+      "total_bytes": 11953735,
+      "lfs_pointer_files": [],
+      "sha256_primary": "10db7c03a5e63a5a3b3e7baa6243aa4918ba045fa8ff0a731d0217491adc727f",
+      "notes": "native GLB requires KHR_draco_mesh_compression + EXT_texture_webp; Blender resave + extension strip produced compatible runtime copy",
+      "status": "converted",
+      "converted_glb": "app/src/main/assets/models/exhibits/perseverance.glb",
+      "glb_bytes": 9404016,
+      "part_count": 68,
+      "joint_count": null,
+      "clip_count": 23,
+      "error": null,
+      "glb_nodes": 88,
+      "glb_mesh_nodes": 68,
+      "glb_meshes": 68,
+      "glb_animations": 23,
+      "glb_extensions_required": [
+        "KHR_draco_mesh_compression"
+      ],
+      "glb_extensions_used": [
+        "KHR_draco_mesh_compression",
+        "KHR_materials_clearcoat",
+        "KHR_materials_transmission",
+        "KHR_materials_specular",
+        "KHR_materials_ior",
+        "EXT_texture_webp"
+      ]
+    },
+    {
+      "id": "falcon9",
+      "name": "SpaceX Falcon 9 Block 4.5 (pyrotechnique asset)",
+      "category": "aerospace_exhibit",
+      "source_type": "third_party",
+      "source_repo": "https://github.com/elodin-sys/pyrotechnique",
+      "source_ref": "a2effe287fd2013e2b6375cf25810c91bec545d3",
+      "path": "references/pyrotechnique",
+      "primary_file": "references/pyrotechnique/assets/models/spacex_falcon_9_block_4.5.glb",
+      "license": "Project Apache-2.0; third-party 3D model provenance not independently verified",
+      "license_file": "references/pyrotechnique/LICENSE",
+      "distribution_allowed": false,
+      "files_count": 1,
+      "total_bytes": 17716532,
+      "lfs_pointer_files": [],
+      "sha256_primary": "989fd2b4ebe14ff5e76e5f34b72a1e0e9084e116fd4e29034d37693a9541d208",
+      "notes": "local reference only; NOT bundled in APK",
+      "status": "skipped_license",
+      "converted_glb": null,
+      "glb_bytes": null,
+      "part_count": 74,
+      "joint_count": null,
+      "clip_count": 0,
+      "error": null,
+      "glb_nodes": 204,
+      "glb_mesh_nodes": 74,
+      "glb_meshes": 74,
+      "glb_animations": 0,
+      "glb_extensions_required": [],
+      "glb_extensions_used": []
+    },
+    {
+      "id": "raptor3",
+      "name": "SpaceX Raptor 3 (stylized model)",
+      "category": "aerospace_exhibit",
+      "source_type": "third_party",
+      "source_repo": "https://github.com/vinaychawla-ops/raptor3-viewer",
+      "source_ref": "5406535f81a641cf517aca9b875a6cbd68bf49d7",
+      "path": "references/raptor3-viewer",
+      "primary_file": "references/raptor3-viewer/viewer/raptor3.glb",
+      "license": "No license file found in repository; artistic stylized model",
+      "license_file": null,
+      "distribution_allowed": false,
+      "files_count": 1,
+      "total_bytes": 394140,
+      "lfs_pointer_files": [],
+      "sha256_primary": "dc3beb5de5f5d18f3a25b4548341edc4929945b406f08fe8546ac19f3b345ee7",
+      "notes": "local reference only; NOT bundled in APK; stylized illustration, not engineering model",
+      "status": "skipped_license",
+      "converted_glb": null,
+      "glb_bytes": null,
+      "part_count": 22,
+      "joint_count": null,
+      "clip_count": 0,
+      "error": null,
+      "glb_nodes": 22,
+      "glb_mesh_nodes": 22,
+      "glb_meshes": 22,
+      "glb_animations": 0,
+      "glb_extensions_required": [],
+      "glb_extensions_used": []
+    },
+    {
+      "id": "xgo_duck",
+      "name": "XGO-Duck robot duck (hardware/3D print)",
+      "category": "quadruped_printed",
+      "source_type": "third_party",
+      "source_repo": "https://github.com/LuwuDynamics/xgoduck_hardware",
+      "source_ref": "082243a2bc5dbabfc5103d01311c696b5ea846b4",
+      "path": "references/xgoduck",
+      "primary_file": "references/xgoduck/3DManufacturingFormat/xgoduckV5.3mf",
+      "license": "CC-BY-NC-SA-4.0 + upstream Microduck third-party terms",
+      "license_file": "references/xgoduck/LICENSING.md",
+      "distribution_allowed": false,
+      "files_count": 120,
+      "total_bytes": 143382237,
+      "lfs_pointer_files": [],
+      "sha256_primary": "978f205377949235f62bcc8dc282aa19d9ecb1b07d98c4c4557652ea00c93116",
+      "stl_count": 98,
+      "stl_assembly_gap": "STL files are individual print parts without assembly/instance transforms; no reliable assembly pose",
+      "threemf": {
+        "XGO_duckV2.3mf": {
+          "bytes": 7926991,
+          "entries": 93,
+          "unit": "millimeter",
+          "objects": 32,
+          "components": 47,
+          "build_items": 32,
+          "has_transform": true,
+          "note": "3MF is a print layout; instance transforms reflect print bed placement, not robot assembly pose"
+        },
+        "xgoduckV5.3mf": {
+          "bytes": 16192851,
+          "entries": 106,
+          "unit": "millimeter",
+          "objects": 50,
+          "components": 50,
+          "build_items": 50,
+          "has_transform": true,
+          "note": "3MF is a print layout; instance transforms reflect print bed placement, not robot assembly pose"
+        }
+      },
+      "notes": "isolated local reference only (CC BY-NC-SA + third-party terms); NOT in APK",
+      "status": "skipped_license",
+      "converted_glb": null,
+      "glb_bytes": null,
+      "part_count": null,
+      "joint_count": null,
+      "clip_count": 0,
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,1610 @@
+{
+  "model": "go2",
+  "glb": "go2.glb",
+  "units": "meter",
+  "up_axis": "glTF Y-up (converted once from MuJoCo Z-up)",
+  "source_xml": "unitree_go2/go2.xml",
+  "keyframe": "home",
+  "keyframe_qpos": [
+    0.0,
+    0.0,
+    0.27,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.9,
+    -1.8,
+    0.0,
+    0.9,
+    -1.8,
+    0.0,
+    0.9,
+    -1.8,
+    0.0,
+    0.9,
+    -1.8
+  ],
+  "keyframe_base_position_gltf": [
+    0.0,
+    0.27,
+    -0.0
+  ],
+  "bodies": [
+    {
+      "id": 0,
+      "name": "world",
+      "parent": -1,
+      "pos": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "quat": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mass": 0.0,
+      "is_world": true
+    },
+    {
+      "id": 1,
+      "name": "base",
+      "parent": 0,
+      "pos": [
+        0.0,
+        0.0,
+        0.445
+      ],
+      "quat": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mass": 6.921,
+      "is_world": false
+    },
+    {
+      "id": 2,
+      "name": "FL_hip",
+      "parent": 1,
+      "pos": [
+        0.1934,
+        0.0465,
+        0.0
+      ],
+      "quat": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mass": 0.678,
+      "is_world": false
+    },
+    {
+      "id": 3,
+      "name": "FL_thigh",
+      "parent": 2,
+      "pos": [
+        0.0,
+        0.0955,
+        0.0
+      ],
+      "quat": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mass": 1.152,
+      "is_world": false
+    },
+    {
+      "id": 4,
+      "name": "FL_calf",
+      "parent": 3,
+      "pos": [
+        0.0,
+        0.0,
+        -0.213
+      ],
+      "quat": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mass": 0.241352,
+      "is_world": false
+    },
+    {
+      "id": 5,
+      "name": "FR_hip",
+      "parent": 1,
+      "pos": [
+        0.1934,
+        -0.0465,
+        0.0
+      ],
+      "quat": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mass": 0.678,
+      "is_world": false
+    },
+    {
+      "id": 6,
+      "name": "FR_thigh",
+      "parent": 5,
+      "pos": [
+        0.0,
+        -0.0955,
+        0.0
+      ],
+      "quat": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mass": 1.152,
+      "is_world": false
+    },
+    {
+      "id": 7,
+      "name": "FR_calf",
+      "parent": 6,
+      "pos": [
+        0.0,
+        0.0,
+        -0.213
+      ],
+      "quat": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mass": 0.241352,
+      "is_world": false
+    },
+    {
+      "id": 8,
+      "name": "RL_hip",
+      "parent": 1,
+      "pos": [
+        -0.1934,
+        0.0465,
+        0.0
+      ],
+      "quat": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mass": 0.678,
+      "is_world": false
+    },
+    {
+      "id": 9,
+      "name": "RL_thigh",
+      "parent": 8,
+      "pos": [
+        0.0,
+        0.0955,
+        0.0
+      ],
+      "quat": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mass": 1.152,
+      "is_world": false
+    },
+    {
+      "id": 10,
+      "name": "RL_calf",
+      "parent": 9,
+      "pos": [
+        0.0,
+        0.0,
+        -0.213
+      ],
+      "quat": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mass": 0.241352,
+      "is_world": false
+    },
+    {
+      "id": 11,
+      "name": "RR_hip",
+      "parent": 1,
+      "pos": [
+        -0.1934,
+        -0.0465,
+        0.0
+      ],
+      "quat": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mass": 0.678,
+      "is_world": false
+    },
+    {
+      "id": 12,
+      "name": "RR_thigh",
+      "parent": 11,
+      "pos": [
+        0.0,
+        -0.0955,
+        0.0
+      ],
+      "quat": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mass": 1.152,
+      "is_world": false
+    },
+    {
+      "id": 13,
+      "name": "RR_calf",
+      "parent": 12,
+      "pos": [
+        0.0,
+        0.0,
+        -0.213
+      ],
+      "quat": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mass": 0.241352,
+      "is_world": false
+    }
+  ],
+  "joints": [
+    {
+      "name": "joint_0",
+      "body": 1,
+      "body_name": "base",
+      "type": "free",
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "range": [
+        0.0,
+        0.0
+      ],
+      "limited": false,
+      "qpos_addr": 0,
+      "qpos_initial": 0.0
+    },
+    {
+      "name": "FL_hip_joint",
+      "body": 2,
+      "body_name": "FL_hip",
+      "type": "hinge",
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "range": [
+        -1.0472,
+        1.0472
+      ],
+      "limited": true,
+      "qpos_addr": 7,
+      "qpos_initial": 0.0
+    },
+    {
+      "name": "FL_thigh_joint",
+      "body": 3,
+      "body_name": "FL_thigh",
+      "type": "hinge",
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "range": [
+        -1.5708,
+        3.4907
+      ],
+      "limited": true,
+      "qpos_addr": 8,
+      "qpos_initial": 0.9
+    },
+    {
+      "name": "FL_calf_joint",
+      "body": 4,
+      "body_name": "FL_calf",
+      "type": "hinge",
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "range": [
+        -2.7227,
+        -0.83776
+      ],
+      "limited": true,
+      "qpos_addr": 9,
+      "qpos_initial": -1.8
+    },
+    {
+      "name": "FR_hip_joint",
+      "body": 5,
+      "body_name": "FR_hip",
+      "type": "hinge",
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "range": [
+        -1.0472,
+        1.0472
+      ],
+      "limited": true,
+      "qpos_addr": 10,
+      "qpos_initial": 0.0
+    },
+    {
+      "name": "FR_thigh_joint",
+      "body": 6,
+      "body_name": "FR_thigh",
+      "type": "hinge",
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "range": [
+        -1.5708,
+        3.4907
+      ],
+      "limited": true,
+      "qpos_addr": 11,
+      "qpos_initial": 0.9
+    },
+    {
+      "name": "FR_calf_joint",
+      "body": 7,
+      "body_name": "FR_calf",
+      "type": "hinge",
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "range": [
+        -2.7227,
+        -0.83776
+      ],
+      "limited": true,
+      "qpos_addr": 12,
+      "qpos_initial": -1.8
+    },
+    {
+      "name": "RL_hip_joint",
+      "body": 8,
+      "body_name": "RL_hip",
+      "type": "hinge",
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "range": [
+        -1.0472,
+        1.0472
+      ],
+      "limited": true,
+      "qpos_addr": 13,
+      "qpos_initial": 0.0
+    },
+    {
+      "name": "RL_thigh_joint",
+      "body": 9,
+      "body_name": "RL_thigh",
+      "type": "hinge",
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "range": [
+        -0.5236,
+        4.5379
+      ],
+      "limited": true,
+      "qpos_addr": 14,
+      "qpos_initial": 0.9
+    },
+    {
+      "name": "RL_calf_joint",
+      "body": 10,
+      "body_name": "RL_calf",
+      "type": "hinge",
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "range": [
+        -2.7227,
+        -0.83776
+      ],
+      "limited": true,
+      "qpos_addr": 15,
+      "qpos_initial": -1.8
+    },
+    {
+      "name": "RR_hip_joint",
+      "body": 11,
+      "body_name": "RR_hip",
+      "type": "hinge",
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "range": [
+        -1.0472,
+        1.0472
+      ],
+      "limited": true,
+      "qpos_addr": 16,
+      "qpos_initial": 0.0
+    },
+    {
+      "name": "RR_thigh_joint",
+      "body": 12,
+      "body_name": "RR_thigh",
+      "type": "hinge",
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "range": [
+        -0.5236,
+        4.5379
+      ],
+      "limited": true,
+      "qpos_addr": 17,
+      "qpos_initial": 0.9
+    },
+    {
+      "name": "RR_calf_joint",
+      "body": 13,
+      "body_name": "RR_calf",
+      "type": "hinge",
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "range": [
+        -2.7227,
+        -0.83776
+      ],
+      "limited": true,
+      "qpos_addr": 18,
+      "qpos_initial": -1.8
+    }
+  ],
+  "materials": {
+    "metal": {
+      "rgba": [
+        0.8999999761581421,
+        0.949999988079071,
+        0.949999988079071,
+        1.0
+      ],
+      "metallic": 0.85,
+      "roughness": 0.32,
+      "texture": null
+    },
+    "black": {
+      "rgba": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "metallic": 0.05,
+      "roughness": 0.78,
+      "texture": null
+    },
+    "white": {
+      "rgba": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.18,
+      "roughness": 0.48,
+      "texture": null
+    },
+    "gray": {
+      "rgba": [
+        0.6717050075531006,
+        0.6924260258674622,
+        0.7742699980735779,
+        1.0
+      ],
+      "metallic": 0.18,
+      "roughness": 0.48,
+      "texture": null
+    }
+  },
+  "parts": [
+    {
+      "id": "base",
+      "node": "base",
+      "body_id": 1,
+      "parent": null,
+      "mjcf_local_position": [
+        0.0,
+        0.0,
+        0.445
+      ],
+      "mjcf_local_quaternion_wxyz": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_position": [
+        0.0,
+        0.445,
+        -0.0
+      ],
+      "local_quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "meshes": [
+        "base_0",
+        "base_1",
+        "base_2",
+        "base_3",
+        "base_4"
+      ],
+      "materials": [
+        "black",
+        "gray",
+        "white"
+      ],
+      "mjcf_bbox_local_min": [
+        -0.128,
+        -0.09722,
+        -0.09684
+      ],
+      "mjcf_bbox_local_max": [
+        0.33196,
+        0.09678,
+        0.08883
+      ],
+      "bbox_local_min_gltf": [
+        -0.128,
+        -0.09684,
+        -0.09678
+      ],
+      "bbox_local_max_gltf": [
+        0.33196,
+        0.08883,
+        0.09722
+      ],
+      "joints": [
+        {
+          "name": "joint_0",
+          "type": "free",
+          "axis_mjcf": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "axis_gltf": [
+            0.0,
+            1.0,
+            -0.0
+          ],
+          "range": [
+            0.0,
+            0.0
+          ],
+          "limited": false,
+          "qpos_initial": 0.0,
+          "qpos_addr": 0
+        }
+      ]
+    },
+    {
+      "id": "FL_hip",
+      "node": "FL_hip",
+      "body_id": 2,
+      "parent": "base",
+      "mjcf_local_position": [
+        0.1934,
+        0.0465,
+        0.0
+      ],
+      "mjcf_local_quaternion_wxyz": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_position": [
+        0.1934,
+        0.0,
+        -0.0465
+      ],
+      "local_quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "meshes": [
+        "hip_0",
+        "hip_1"
+      ],
+      "materials": [
+        "gray",
+        "metal"
+      ],
+      "mjcf_bbox_local_min": [
+        -0.06962,
+        -0.03808,
+        -0.04939
+      ],
+      "mjcf_bbox_local_max": [
+        0.04846,
+        0.03752,
+        0.0491
+      ],
+      "bbox_local_min_gltf": [
+        -0.06962,
+        -0.04939,
+        -0.03752
+      ],
+      "bbox_local_max_gltf": [
+        0.04846,
+        0.0491,
+        0.03808
+      ],
+      "joints": [
+        {
+          "name": "FL_hip_joint",
+          "type": "hinge",
+          "axis_mjcf": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "axis_gltf": [
+            1.0,
+            0.0,
+            -0.0
+          ],
+          "range": [
+            -1.0472,
+            1.0472
+          ],
+          "limited": true,
+          "qpos_initial": 0.0,
+          "qpos_addr": 7
+        }
+      ]
+    },
+    {
+      "id": "FL_thigh",
+      "node": "FL_thigh",
+      "body_id": 3,
+      "parent": "FL_hip",
+      "mjcf_local_position": [
+        0.0,
+        0.0955,
+        0.0
+      ],
+      "mjcf_local_quaternion_wxyz": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_position": [
+        0.0,
+        0.0,
+        -0.0955
+      ],
+      "local_quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "meshes": [
+        "thigh_0",
+        "thigh_1"
+      ],
+      "materials": [
+        "gray",
+        "metal"
+      ],
+      "mjcf_bbox_local_min": [
+        -0.04839,
+        -0.0568,
+        -0.22735
+      ],
+      "mjcf_bbox_local_max": [
+        0.04846,
+        0.01662,
+        0.05058
+      ],
+      "bbox_local_min_gltf": [
+        -0.04839,
+        -0.22735,
+        -0.01662
+      ],
+      "bbox_local_max_gltf": [
+        0.04846,
+        0.05058,
+        0.0568
+      ],
+      "joints": [
+        {
+          "name": "FL_thigh_joint",
+          "type": "hinge",
+          "axis_mjcf": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "axis_gltf": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "range": [
+            -1.5708,
+            3.4907
+          ],
+          "limited": true,
+          "qpos_initial": 0.9,
+          "qpos_addr": 8
+        }
+      ]
+    },
+    {
+      "id": "FL_calf",
+      "node": "FL_calf",
+      "body_id": 4,
+      "parent": "FL_thigh",
+      "mjcf_local_position": [
+        0.0,
+        0.0,
+        -0.213
+      ],
+      "mjcf_local_quaternion_wxyz": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_position": [
+        0.0,
+        -0.213,
+        -0.0
+      ],
+      "local_quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "meshes": [
+        "calf_0",
+        "calf_1",
+        "foot"
+      ],
+      "materials": [
+        "black",
+        "gray"
+      ],
+      "mjcf_bbox_local_min": [
+        -0.02603,
+        -0.01978,
+        -0.23591
+      ],
+      "mjcf_bbox_local_max": [
+        0.03244,
+        0.02001,
+        0.03109
+      ],
+      "bbox_local_min_gltf": [
+        -0.02603,
+        -0.23591,
+        -0.02001
+      ],
+      "bbox_local_max_gltf": [
+        0.03244,
+        0.03109,
+        0.01978
+      ],
+      "joints": [
+        {
+          "name": "FL_calf_joint",
+          "type": "hinge",
+          "axis_mjcf": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "axis_gltf": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "range": [
+            -2.7227,
+            -0.83776
+          ],
+          "limited": true,
+          "qpos_initial": -1.8,
+          "qpos_addr": 9
+        }
+      ]
+    },
+    {
+      "id": "FR_hip",
+      "node": "FR_hip",
+      "body_id": 5,
+      "parent": "base",
+      "mjcf_local_position": [
+        0.1934,
+        -0.0465,
+        0.0
+      ],
+      "mjcf_local_quaternion_wxyz": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_position": [
+        0.1934,
+        0.0,
+        0.0465
+      ],
+      "local_quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "meshes": [
+        "hip_0",
+        "hip_1"
+      ],
+      "materials": [
+        "gray",
+        "metal"
+      ],
+      "mjcf_bbox_local_min": [
+        -0.06962,
+        -0.03752,
+        -0.0491
+      ],
+      "mjcf_bbox_local_max": [
+        0.04846,
+        0.03808,
+        0.04939
+      ],
+      "bbox_local_min_gltf": [
+        -0.06962,
+        -0.0491,
+        -0.03808
+      ],
+      "bbox_local_max_gltf": [
+        0.04846,
+        0.04939,
+        0.03752
+      ],
+      "joints": [
+        {
+          "name": "FR_hip_joint",
+          "type": "hinge",
+          "axis_mjcf": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "axis_gltf": [
+            1.0,
+            0.0,
+            -0.0
+          ],
+          "range": [
+            -1.0472,
+            1.0472
+          ],
+          "limited": true,
+          "qpos_initial": 0.0,
+          "qpos_addr": 10
+        }
+      ]
+    },
+    {
+      "id": "FR_thigh",
+      "node": "FR_thigh",
+      "body_id": 6,
+      "parent": "FR_hip",
+      "mjcf_local_position": [
+        0.0,
+        -0.0955,
+        0.0
+      ],
+      "mjcf_local_quaternion_wxyz": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_position": [
+        0.0,
+        0.0,
+        0.0955
+      ],
+      "local_quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "meshes": [
+        "thigh_mirror_0",
+        "thigh_mirror_1"
+      ],
+      "materials": [
+        "gray",
+        "metal"
+      ],
+      "mjcf_bbox_local_min": [
+        -0.04839,
+        -0.01662,
+        -0.22735
+      ],
+      "mjcf_bbox_local_max": [
+        0.04846,
+        0.0568,
+        0.05058
+      ],
+      "bbox_local_min_gltf": [
+        -0.04839,
+        -0.22735,
+        -0.0568
+      ],
+      "bbox_local_max_gltf": [
+        0.04846,
+        0.05058,
+        0.01662
+      ],
+      "joints": [
+        {
+          "name": "FR_thigh_joint",
+          "type": "hinge",
+          "axis_mjcf": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "axis_gltf": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "range": [
+            -1.5708,
+            3.4907
+          ],
+          "limited": true,
+          "qpos_initial": 0.9,
+          "qpos_addr": 11
+        }
+      ]
+    },
+    {
+      "id": "FR_calf",
+      "node": "FR_calf",
+      "body_id": 7,
+      "parent": "FR_thigh",
+      "mjcf_local_position": [
+        0.0,
+        0.0,
+        -0.213
+      ],
+      "mjcf_local_quaternion_wxyz": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_position": [
+        0.0,
+        -0.213,
+        -0.0
+      ],
+      "local_quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "meshes": [
+        "calf_mirror_0",
+        "calf_mirror_1",
+        "foot"
+      ],
+      "materials": [
+        "black",
+        "gray"
+      ],
+      "mjcf_bbox_local_min": [
+        -0.02603,
+        -0.02001,
+        -0.23591
+      ],
+      "mjcf_bbox_local_max": [
+        0.03244,
+        0.01983,
+        0.03109
+      ],
+      "bbox_local_min_gltf": [
+        -0.02603,
+        -0.23591,
+        -0.01983
+      ],
+      "bbox_local_max_gltf": [
+        0.03244,
+        0.03109,
+        0.02001
+      ],
+      "joints": [
+        {
+          "name": "FR_calf_joint",
+          "type": "hinge",
+          "axis_mjcf": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "axis_gltf": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "range": [
+            -2.7227,
+            -0.83776
+          ],
+          "limited": true,
+          "qpos_initial": -1.8,
+          "qpos_addr": 12
+        }
+      ]
+    },
+    {
+      "id": "RL_hip",
+      "node": "RL_hip",
+      "body_id": 8,
+      "parent": "base",
+      "mjcf_local_position": [
+        -0.1934,
+        0.0465,
+        0.0
+      ],
+      "mjcf_local_quaternion_wxyz": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_position": [
+        -0.1934,
+        0.0,
+        -0.0465
+      ],
+      "local_quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "meshes": [
+        "hip_0",
+        "hip_1"
+      ],
+      "materials": [
+        "gray",
+        "metal"
+      ],
+      "mjcf_bbox_local_min": [
+        -0.04846,
+        -0.03808,
+        -0.0491
+      ],
+      "mjcf_bbox_local_max": [
+        0.06962,
+        0.03752,
+        0.04939
+      ],
+      "bbox_local_min_gltf": [
+        -0.04846,
+        -0.0491,
+        -0.03752
+      ],
+      "bbox_local_max_gltf": [
+        0.06962,
+        0.04939,
+        0.03808
+      ],
+      "joints": [
+        {
+          "name": "RL_hip_joint",
+          "type": "hinge",
+          "axis_mjcf": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "axis_gltf": [
+            1.0,
+            0.0,
+            -0.0
+          ],
+          "range": [
+            -1.0472,
+            1.0472
+          ],
+          "limited": true,
+          "qpos_initial": 0.0,
+          "qpos_addr": 13
+        }
+      ]
+    },
+    {
+      "id": "RL_thigh",
+      "node": "RL_thigh",
+      "body_id": 9,
+      "parent": "RL_hip",
+      "mjcf_local_position": [
+        0.0,
+        0.0955,
+        0.0
+      ],
+      "mjcf_local_quaternion_wxyz": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_position": [
+        0.0,
+        0.0,
+        -0.0955
+      ],
+      "local_quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "meshes": [
+        "thigh_0",
+        "thigh_1"
+      ],
+      "materials": [
+        "gray",
+        "metal"
+      ],
+      "mjcf_bbox_local_min": [
+        -0.04839,
+        -0.0568,
+        -0.22735
+      ],
+      "mjcf_bbox_local_max": [
+        0.04846,
+        0.01662,
+        0.05058
+      ],
+      "bbox_local_min_gltf": [
+        -0.04839,
+        -0.22735,
+        -0.01662
+      ],
+      "bbox_local_max_gltf": [
+        0.04846,
+        0.05058,
+        0.0568
+      ],
+      "joints": [
+        {
+          "name": "RL_thigh_joint",
+          "type": "hinge",
+          "axis_mjcf": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "axis_gltf": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "range": [
+            -0.5236,
+            4.5379
+          ],
+          "limited": true,
+          "qpos_initial": 0.9,
+          "qpos_addr": 14
+        }
+      ]
+    },
+    {
+      "id": "RL_calf",
+      "node": "RL_calf",
+      "body_id": 10,
+      "parent": "RL_thigh",
+      "mjcf_local_position": [
+        0.0,
+        0.0,
+        -0.213
+      ],
+      "mjcf_local_quaternion_wxyz": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_position": [
+        0.0,
+        -0.213,
+        -0.0
+      ],
+      "local_quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "meshes": [
+        "calf_0",
+        "calf_1",
+        "foot"
+      ],
+      "materials": [
+        "black",
+        "gray"
+      ],
+      "mjcf_bbox_local_min": [
+        -0.02603,
+        -0.01978,
+        -0.23591
+      ],
+      "mjcf_bbox_local_max": [
+        0.03244,
+        0.02001,
+        0.03109
+      ],
+      "bbox_local_min_gltf": [
+        -0.02603,
+        -0.23591,
+        -0.02001
+      ],
+      "bbox_local_max_gltf": [
+        0.03244,
+        0.03109,
+        0.01978
+      ],
+      "joints": [
+        {
+          "name": "RL_calf_joint",
+          "type": "hinge",
+          "axis_mjcf": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "axis_gltf": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "range": [
+            -2.7227,
+            -0.83776
+          ],
+          "limited": true,
+          "qpos_initial": -1.8,
+          "qpos_addr": 15
+        }
+      ]
+    },
+    {
+      "id": "RR_hip",
+      "node": "RR_hip",
+      "body_id": 11,
+      "parent": "base",
+      "mjcf_local_position": [
+        -0.1934,
+        -0.0465,
+        0.0
+      ],
+      "mjcf_local_quaternion_wxyz": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_position": [
+        -0.1934,
+        0.0,
+        0.0465
+      ],
+      "local_quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "meshes": [
+        "hip_0",
+        "hip_1"
+      ],
+      "materials": [
+        "gray",
+        "metal"
+      ],
+      "mjcf_bbox_local_min": [
+        -0.04846,
+        -0.03752,
+        -0.04939
+      ],
+      "mjcf_bbox_local_max": [
+        0.06962,
+        0.03808,
+        0.0491
+      ],
+      "bbox_local_min_gltf": [
+        -0.04846,
+        -0.04939,
+        -0.03808
+      ],
+      "bbox_local_max_gltf": [
+        0.06962,
+        0.0491,
+        0.03752
+      ],
+      "joints": [
+        {
+          "name": "RR_hip_joint",
+          "type": "hinge",
+          "axis_mjcf": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "axis_gltf": [
+            1.0,
+            0.0,
+            -0.0
+          ],
+          "range": [
+            -1.0472,
+            1.0472
+          ],
+          "limited": true,
+          "qpos_initial": 0.0,
+          "qpos_addr": 16
+        }
+      ]
+    },
+    {
+      "id": "RR_thigh",
+      "node": "RR_thigh",
+      "body_id": 12,
+      "parent": "RR_hip",
+      "mjcf_local_position": [
+        0.0,
+        -0.0955,
+        0.0
+      ],
+      "mjcf_local_quaternion_wxyz": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_position": [
+        0.0,
+        0.0,
+        0.0955
+      ],
+      "local_quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "meshes": [
+        "thigh_mirror_0",
+        "thigh_mirror_1"
+      ],
+      "materials": [
+        "gray",
+        "metal"
+      ],
+      "mjcf_bbox_local_min": [
+        -0.04839,
+        -0.01662,
+        -0.22735
+      ],
+      "mjcf_bbox_local_max": [
+        0.04846,
+        0.0568,
+        0.05058
+      ],
+      "bbox_local_min_gltf": [
+        -0.04839,
+        -0.22735,
+        -0.0568
+      ],
+      "bbox_local_max_gltf": [
+        0.04846,
+        0.05058,
+        0.01662
+      ],
+      "joints": [
+        {
+          "name": "RR_thigh_joint",
+          "type": "hinge",
+          "axis_mjcf": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "axis_gltf": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "range": [
+            -0.5236,
+            4.5379
+          ],
+          "limited": true,
+          "qpos_initial": 0.9,
+          "qpos_addr": 17
+        }
+      ]
+    },
+    {
+      "id": "RR_calf",
+      "node": "RR_calf",
+      "body_id": 13,
+      "parent": "RR_thigh",
+      "mjcf_local_position": [
+        0.0,
+        0.0,
+        -0.213
+      ],
+      "mjcf_local_quaternion_wxyz": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_position": [
+        0.0,
+        -0.213,
+        -0.0
+      ],
+      "local_quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "meshes": [
+        "calf_mirror_0",
+        "calf_mirror_1",
+        "foot"
+      ],
+      "materials": [
+        "black",
+        "gray"
+      ],
+      "mjcf_bbox_local_min": [
+        -0.02603,
+        -0.02001,
+        -0.23591
+      ],
+      "mjcf_bbox_local_max": [
+        0.03244,
+        0.01983,
+        0.03109
+      ],
+      "bbox_local_min_gltf": [
+        -0.02603,
+        -0.23591,
+        -0.01983
+      ],
+      "bbox_local_max_gltf": [
+        0.03244,
+        0.03109,
+        0.02001
+      ],
+      "joints": [
+        {
+          "name": "RR_calf_joint",
+          "type": "hinge",
+          "axis_mjcf": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "axis_gltf": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "range": [
+            -2.7227,
+            -0.83776
+          ],
+          "limited": true,
+          "qpos_initial": -1.8,
+          "qpos_addr": 18
+        }
+      ]
+    }
+  ],
+  "mesh_count": 33,
+  "body_count": 13,
+  "part_count": 13
+}
