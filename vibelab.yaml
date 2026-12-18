@@ -18,8 +18,8 @@ app:
     - file: assets/demo.mp4
       cover: assets/video-cover.jpg
 version:
-  name: 0.3.0
-  notes: 首版提供 10 个机械展品、Go2 步态问答与拆装、V8 联动、室内摆放和双指夹爪模拟试戴。
+  name: 0.3.1
+  notes: 更新演示视频与学习指引，跟着机器狗观察步态、拆装关节，再体验第一视角机械夹爪。
   contact_email: ''
   review_notes: ''
 build:

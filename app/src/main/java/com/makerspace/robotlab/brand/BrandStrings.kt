@@ -50,7 +50,7 @@ object BrandStrings {
     const val SETTINGS_MUTE = "静音开场音效"
     const val SETTINGS_MUTE_NOTE = "仅控制应用内原创机械音效，不修改系统音量"
     const val SETTINGS_CLOSE = "关闭"
-    const val SETTINGS_VERSION = "v0.3.0 · PICO Space Program 2026"
+    const val SETTINGS_VERSION = "v0.3.1 · PICO Space Program 2026"
 
     // ---------- workspace chrome
     const val LIBRARY_TITLE = "模型资源库"
